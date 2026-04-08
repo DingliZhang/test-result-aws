@@ -1,0 +1,2399 @@
+--- Execution profile ---
+Total samples       : 685
+
+--- 330000000 ns (4.71%), 33 samples
+  [ 0] PSPromotionManager::drain_stacks
+  [ 1] steal_work
+  [ 2] ScavengeRootsTask::work
+  [ 3] WorkerThread::run
+  [ 4] Thread::call_run
+  [ 5] thread_native_entry
+  [ 6] /usr/lib/aarch64-linux-gnu/libc.so.6
+  [ 7] /usr/lib/aarch64-linux-gnu/libc.so.6
+
+--- 310000000 ns (4.43%), 31 samples
+  [ 0] java.util.HashMap.getNode
+  [ 1] java.util.HashMap.get
+  [ 2] org.spec.jbb.core.collections.HashMultiSet.update
+  [ 3] org.spec.jbb.core.collections.AbstractMultiSet.add
+  [ 4] org.spec.jbb.hq.tx.SupermarketAudit.summarizeReceipt
+  [ 5] org.spec.jbb.hq.tx.SupermarketAudit.collect
+  [ 6] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [ 7] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [ 8] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 9] org.spec.jbb.hq.HQ.execute
+  [10] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [11] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [12] java.util.concurrent.ForkJoinTask.doExec
+  [13] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [14] java.util.concurrent.ForkJoinPool.runWorker
+  [15] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 290000000 ns (4.14%), 29 samples
+  [ 0] java.util.HashMap.getNode
+  [ 1] java.util.HashMap.get
+  [ 2] org.spec.jbb.core.collections.HashMultiSet.update
+  [ 3] org.spec.jbb.core.collections.AbstractMultiSet.add
+  [ 4] org.spec.jbb.hq.tx.SupermarketAudit.summarizeReceipt
+  [ 5] org.spec.jbb.hq.tx.SupermarketAudit.collect
+  [ 6] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [ 7] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [ 8] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 9] org.spec.jbb.hq.HQ.execute
+  [10] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [11] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [12] java.util.concurrent.ForkJoinTask.doExec
+  [13] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [14] java.util.concurrent.ForkJoinPool.runWorker
+  [15] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 260000000 ns (3.71%), 26 samples
+  [ 0] PSPromotionManager::drain_stacks
+  [ 1] PSCardTable::scavenge_contents_parallel
+  [ 2] ScavengeRootsTask::work
+  [ 3] WorkerThread::run
+  [ 4] Thread::call_run
+  [ 5] thread_native_entry
+  [ 6] /usr/lib/aarch64-linux-gnu/libc.so.6
+  [ 7] /usr/lib/aarch64-linux-gnu/libc.so.6
+
+--- 240000000 ns (3.43%), 23 samples
+  [ 0] java.util.concurrent.ConcurrentHashMap.get
+  [ 1] org.spec.jbb.core.collections.ConcurrentCreateHashMap.getOrCreate
+  [ 2] org.spec.jbb.hq.db.Storage.adjustSupermarketInventory
+  [ 3] org.spec.jbb.hq.HQ.adjustSupermarketInventory
+  [ 4] org.spec.jbb.hq.tx.PurchaseReceiptTransaction.execute
+  [ 5] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 6] org.spec.jbb.hq.HQ.execute
+  [ 7] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 9] java.util.concurrent.ForkJoinTask.doExec
+  [10] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [11] java.util.concurrent.ForkJoinPool.runWorker
+  [12] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 140000000 ns (2.00%), 14 samples
+  [ 0] oopDesc* PSPromotionManager::copy_unmarked_to_survivor_space<false>
+  [ 1] PSPromotionManager::drain_stacks
+  [ 2] PSCardTable::scavenge_contents_parallel
+  [ 3] ScavengeRootsTask::work
+  [ 4] WorkerThread::run
+  [ 5] Thread::call_run
+  [ 6] thread_native_entry
+  [ 7] /usr/lib/aarch64-linux-gnu/libc.so.6
+  [ 8] /usr/lib/aarch64-linux-gnu/libc.so.6
+
+--- 140000000 ns (2.00%), 13 samples
+  [ 0] java.util.Collections.indexedBinarySearch
+  [ 1] java.util.Collections.binarySearch
+  [ 2] org.spec.jbb.core.collections.CardMix.next
+  [ 3] org.spec.jbb.core.purchase.CustomerSpecificPurchaseAgent.getNextProducts
+  [ 4] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 5] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 6] org.spec.jbb.sm.SM.execute
+  [ 7] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 9] java.util.concurrent.ForkJoinTask.doExec
+  [10] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [11] java.util.concurrent.ForkJoinPool.runWorker
+  [12] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 140000000 ns (2.00%), 14 samples
+  [ 0] java.util.concurrent.ConcurrentHashMap.get
+  [ 1] org.spec.jbb.core.cache.SoftReferenceCache.get
+  [ 2] org.spec.jbb.sm.tx.AbstractSMTransaction.resolveProduct
+  [ 3] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 4] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 5] org.spec.jbb.sm.SM.execute
+  [ 6] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 7] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 8] java.util.concurrent.ForkJoinTask.doExec
+  [ 9] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [10] java.util.concurrent.ForkJoinPool.runWorker
+  [11] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 130000000 ns (1.86%), 13 samples
+  [ 0] java.util.concurrent.ConcurrentHashMap.get
+  [ 1] org.spec.jbb.core.cache.SoftReferenceCache.get
+  [ 2] org.spec.jbb.sm.tx.AbstractSMTransaction.resolveProduct
+  [ 3] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 4] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 5] org.spec.jbb.sm.SM.execute
+  [ 6] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 7] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 8] java.util.concurrent.ForkJoinTask.doExec
+  [ 9] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [10] java.util.concurrent.ForkJoinPool.runWorker
+  [11] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 100000000 ns (1.43%), 10 samples
+  [ 0] void OopOopIterateBackwardsDispatch<PSPushContentsClosure>::Table::oop_oop_iterate_backwards<InstanceKlass, narrowOop>
+  [ 1] oopDesc* PSPromotionManager::copy_unmarked_to_survivor_space<false>
+  [ 2] PSPromotionManager::drain_stacks
+  [ 3] PSCardTable::scavenge_contents_parallel
+  [ 4] ScavengeRootsTask::work
+  [ 5] WorkerThread::run
+  [ 6] Thread::call_run
+  [ 7] thread_native_entry
+  [ 8] /usr/lib/aarch64-linux-gnu/libc.so.6
+  [ 9] /usr/lib/aarch64-linux-gnu/libc.so.6
+
+--- 90000000 ns (1.29%), 9 samples
+  [ 0] atomic_entry_points_stub (stub gen)
+  [ 1] oopDesc* PSPromotionManager::copy_unmarked_to_survivor_space<false>
+  [ 2] PSPromotionManager::drain_stacks
+  [ 3] PSCardTable::scavenge_contents_parallel
+  [ 4] ScavengeRootsTask::work
+  [ 5] WorkerThread::run
+  [ 6] Thread::call_run
+  [ 7] thread_native_entry
+  [ 8] /usr/lib/aarch64-linux-gnu/libc.so.6
+  [ 9] /usr/lib/aarch64-linux-gnu/libc.so.6
+
+--- 90000000 ns (1.29%), 9 samples
+  [ 0] java.util.concurrent.ConcurrentHashMap.get
+  [ 1] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.lookup
+  [ 2] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.lookupOrFail
+  [ 3] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.reserve
+  [ 4] org.spec.jbb.sm.tx.AbstractSMTransaction.reserveProduct
+  [ 5] org.spec.jbb.sm.tx.InStorePurchaseTransaction.doPurchase
+  [ 6] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 7] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 8] org.spec.jbb.sm.SM.execute
+  [ 9] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [10] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [11] java.util.concurrent.ForkJoinTask.doExec
+  [12] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [13] java.util.concurrent.ForkJoinPool.runWorker
+  [14] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 90000000 ns (1.29%), 9 samples
+  [ 0] java.util.Collections.indexedBinarySearch
+  [ 1] java.util.Collections.binarySearch
+  [ 2] org.spec.jbb.core.collections.CardMix.next
+  [ 3] org.spec.jbb.core.purchase.CustomerSpecificPurchaseAgent.getNextProducts
+  [ 4] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 5] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 6] org.spec.jbb.sm.SM.execute
+  [ 7] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 9] java.util.concurrent.ForkJoinTask.doExec
+  [10] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [11] java.util.concurrent.ForkJoinPool.runWorker
+  [12] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 80000000 ns (1.14%), 8 samples
+  [ 0] java.util.HashMap.getNode
+  [ 1] java.util.HashMap.get
+  [ 2] org.spec.jbb.core.collections.HashMultiSet.update
+  [ 3] org.spec.jbb.core.collections.AbstractMultiSet.addAll
+  [ 4] org.spec.jbb.hq.tx.AssociativityOfCategoryTransaction.execute
+  [ 5] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 6] org.spec.jbb.hq.HQ.execute
+  [ 7] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 9] java.util.concurrent.ForkJoinTask.doExec
+  [10] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [11] java.util.concurrent.ForkJoinPool.runWorker
+  [12] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 80000000 ns (1.14%), 8 samples
+  [ 0] java.util.RegularEnumSet$EnumSetIterator.next
+  [ 1] java.util.AbstractCollection.toArray
+  [ 2] java.util.ArrayList.<init>
+  [ 3] org.spec.jbb.core.collections.CollectionUtils.elementsAsList
+  [ 4] org.spec.jbb.hq.tx.SupermarketAudit.analyze
+  [ 5] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [ 6] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [ 7] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 8] org.spec.jbb.hq.HQ.execute
+  [ 9] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [10] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [11] java.util.concurrent.ForkJoinTask.doExec
+  [12] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [13] java.util.concurrent.ForkJoinPool.runWorker
+  [14] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 80000000 ns (1.14%), 8 samples
+  [ 0] java.util.HashMap.getNode
+  [ 1] java.util.HashMap.get
+  [ 2] org.spec.jbb.core.collections.HashMultiSet.update
+  [ 3] org.spec.jbb.core.collections.AbstractMultiSet.addAll
+  [ 4] org.spec.jbb.hq.tx.AssociativityOfCategoryTransaction.execute
+  [ 5] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 6] org.spec.jbb.hq.HQ.execute
+  [ 7] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 9] java.util.concurrent.ForkJoinTask.doExec
+  [10] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [11] java.util.concurrent.ForkJoinPool.runWorker
+  [12] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 70000000 ns (1.00%), 7 samples
+  [ 0] /usr/lib/aarch64-linux-gnu/libc.so.6
+  [ 1] /usr/lib/aarch64-linux-gnu/libc.so.6
+  [ 2] /usr/lib/aarch64-linux-gnu/libc.so.6
+  [ 3] pthread_cond_wait
+  [ 4] Parker::park
+  [ 5] Unsafe_Park
+  [ 6] jdk.internal.misc.Unsafe.park
+  [ 7] java.util.concurrent.ForkJoinPool.awaitWork
+  [ 8] java.util.concurrent.ForkJoinPool.runWorker
+  [ 9] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 70000000 ns (1.00%), 7 samples
+  [ 0] java.util.TimSort.binarySort
+  [ 1] java.util.TimSort.sort
+  [ 2] java.util.Arrays.sort
+  [ 3] java.util.ArrayList.sortRange
+  [ 4] java.util.ArrayList.sort
+  [ 5] java.util.Collections.sort
+  [ 6] org.spec.jbb.core.collections.CollectionUtils.elementsAsList
+  [ 7] org.spec.jbb.hq.tx.SupermarketAudit.analyze
+  [ 8] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [ 9] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [10] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [11] org.spec.jbb.hq.HQ.execute
+  [12] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [13] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [14] java.util.concurrent.ForkJoinTask.doExec
+  [15] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [16] java.util.concurrent.ForkJoinPool.runWorker
+  [17] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 70000000 ns (1.00%), 7 samples
+  [ 0] java.lang.Long.equals
+  [ 1] java.util.HashMap.getNode
+  [ 2] java.util.HashMap.get
+  [ 3] org.spec.jbb.core.collections.HashMultiSet.update
+  [ 4] org.spec.jbb.core.collections.AbstractMultiSet.add
+  [ 5] org.spec.jbb.hq.tx.SupermarketAudit.summarizeReceipt
+  [ 6] org.spec.jbb.hq.tx.SupermarketAudit.collect
+  [ 7] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [ 8] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [ 9] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [10] org.spec.jbb.hq.HQ.execute
+  [11] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [12] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [13] java.util.concurrent.ForkJoinTask.doExec
+  [14] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [15] java.util.concurrent.ForkJoinPool.runWorker
+  [16] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 60000000 ns (0.86%), 6 samples
+  [ 0] PSPromotionManager::drain_stacks
+  [ 1] PSThreadRootsTaskClosure::do_thread
+  [ 2] Threads::possibly_parallel_threads_do
+  [ 3] ScavengeRootsTask::work
+  [ 4] WorkerThread::run
+  [ 5] Thread::call_run
+  [ 6] thread_native_entry
+  [ 7] /usr/lib/aarch64-linux-gnu/libc.so.6
+  [ 8] /usr/lib/aarch64-linux-gnu/libc.so.6
+
+--- 60000000 ns (0.86%), 6 samples
+  [ 0] java.util.ArrayList.grow
+  [ 1] java.util.ArrayList.add
+  [ 2] java.util.ArrayList.add
+  [ 3] org.spec.jbb.core.collections.CollectionUtils.map
+  [ 4] org.spec.jbb.core.collections.CollectionUtils.elementsAsList
+  [ 5] org.spec.jbb.hq.tx.SupermarketAudit.analyze
+  [ 6] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [ 7] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [ 8] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 9] org.spec.jbb.hq.HQ.execute
+  [10] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [11] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [12] java.util.concurrent.ForkJoinTask.doExec
+  [13] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [14] java.util.concurrent.ForkJoinPool.runWorker
+  [15] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 60000000 ns (0.86%), 6 samples
+  [ 0] java.util.ArrayList.grow
+  [ 1] java.util.ArrayList.add
+  [ 2] java.util.ArrayList.add
+  [ 3] org.spec.jbb.core.collections.CollectionUtils.map
+  [ 4] org.spec.jbb.core.collections.CollectionUtils.elementsAsList
+  [ 5] org.spec.jbb.hq.tx.SupermarketAudit.analyze
+  [ 6] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [ 7] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [ 8] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 9] org.spec.jbb.hq.HQ.execute
+  [10] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [11] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [12] java.util.concurrent.ForkJoinTask.doExec
+  [13] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [14] java.util.concurrent.ForkJoinPool.runWorker
+  [15] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 60000000 ns (0.86%), 6 samples
+  [ 0] oopDesc* PSPromotionManager::copy_unmarked_to_survivor_space<false>
+  [ 1] PSPromotionManager::drain_stacks
+  [ 2] steal_work
+  [ 3] ScavengeRootsTask::work
+  [ 4] WorkerThread::run
+  [ 5] Thread::call_run
+  [ 6] thread_native_entry
+  [ 7] /usr/lib/aarch64-linux-gnu/libc.so.6
+  [ 8] /usr/lib/aarch64-linux-gnu/libc.so.6
+
+--- 50000000 ns (0.71%), 5 samples
+  [ 0] java.util.TimSort.binarySort
+  [ 1] java.util.TimSort.sort
+  [ 2] java.util.Arrays.sort
+  [ 3] java.util.ArrayList.sortRange
+  [ 4] java.util.ArrayList.sort
+  [ 5] java.util.Collections.sort
+  [ 6] org.spec.jbb.core.collections.CollectionUtils.elementsAsList
+  [ 7] org.spec.jbb.hq.tx.SupermarketAudit.analyze
+  [ 8] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [ 9] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [10] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [11] org.spec.jbb.hq.HQ.execute
+  [12] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [13] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [14] java.util.concurrent.ForkJoinTask.doExec
+  [15] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [16] java.util.concurrent.ForkJoinPool.runWorker
+  [17] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 50000000 ns (0.71%), 5 samples
+  [ 0] java.lang.Long.equals
+  [ 1] java.util.HashMap.getNode
+  [ 2] java.util.HashMap.get
+  [ 3] org.spec.jbb.core.collections.HashMultiSet.update
+  [ 4] org.spec.jbb.core.collections.AbstractMultiSet.add
+  [ 5] org.spec.jbb.hq.tx.SupermarketAudit.summarizeReceipt
+  [ 6] org.spec.jbb.hq.tx.SupermarketAudit.collect
+  [ 7] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [ 8] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [ 9] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [10] org.spec.jbb.hq.HQ.execute
+  [11] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [12] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [13] java.util.concurrent.ForkJoinTask.doExec
+  [14] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [15] java.util.concurrent.ForkJoinPool.runWorker
+  [16] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 40000000 ns (0.57%), 4 samples
+  [ 0] java.util.HashMap.resize
+  [ 1] java.util.HashMap.putVal
+  [ 2] java.util.HashMap.put
+  [ 3] org.spec.jbb.core.collections.HashMultiSet.update
+  [ 4] org.spec.jbb.core.collections.AbstractMultiSet.add
+  [ 5] org.spec.jbb.hq.tx.SupermarketAudit.summarizeReceipt
+  [ 6] org.spec.jbb.hq.tx.SupermarketAudit.collect
+  [ 7] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [ 8] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [ 9] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [10] org.spec.jbb.hq.HQ.execute
+  [11] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [12] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [13] java.util.concurrent.ForkJoinTask.doExec
+  [14] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [15] java.util.concurrent.ForkJoinPool.runWorker
+  [16] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 40000000 ns (0.57%), 4 samples
+  [ 0] java.util.concurrent.ConcurrentHashMap.get
+  [ 1] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.lookup
+  [ 2] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.lookupOrFail
+  [ 3] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.reserve
+  [ 4] org.spec.jbb.sm.tx.AbstractSMTransaction.reserveProduct
+  [ 5] org.spec.jbb.sm.tx.InStorePurchaseTransaction.doPurchase
+  [ 6] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 7] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 8] org.spec.jbb.sm.SM.execute
+  [ 9] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [10] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [11] java.util.concurrent.ForkJoinTask.doExec
+  [12] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [13] java.util.concurrent.ForkJoinPool.runWorker
+  [14] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 40000000 ns (0.57%), 4 samples
+  [ 0] java.util.TimSort.binarySort
+  [ 1] java.util.TimSort.sort
+  [ 2] java.util.Arrays.sort
+  [ 3] java.util.ArrayList.sortRange
+  [ 4] java.util.ArrayList.sort
+  [ 5] java.util.Collections.sort
+  [ 6] org.spec.jbb.core.collections.CollectionUtils.elementsAsList
+  [ 7] org.spec.jbb.hq.tx.AssociativityOfCategoryTransaction.execute
+  [ 8] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 9] org.spec.jbb.hq.HQ.execute
+  [10] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [11] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [12] java.util.concurrent.ForkJoinTask.doExec
+  [13] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [14] java.util.concurrent.ForkJoinPool.runWorker
+  [15] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 40000000 ns (0.57%), 4 samples
+  [ 0] java.util.concurrent.ConcurrentHashMap.get
+  [ 1] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.lookup
+  [ 2] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.getDiscount
+  [ 3] org.spec.jbb.sm.tx.InStorePurchaseTransaction.doPurchase
+  [ 4] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 5] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 6] org.spec.jbb.sm.SM.execute
+  [ 7] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 9] java.util.concurrent.ForkJoinTask.doExec
+  [10] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [11] java.util.concurrent.ForkJoinPool.runWorker
+  [12] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 40000000 ns (0.57%), 4 samples
+  [ 0] atomic_entry_points_stub (stub gen)
+  [ 1] oopDesc* PSPromotionManager::copy_unmarked_to_survivor_space<false>
+  [ 2] PSPromotionManager::drain_stacks
+  [ 3] steal_work
+  [ 4] ScavengeRootsTask::work
+  [ 5] WorkerThread::run
+  [ 6] Thread::call_run
+  [ 7] thread_native_entry
+  [ 8] /usr/lib/aarch64-linux-gnu/libc.so.6
+  [ 9] /usr/lib/aarch64-linux-gnu/libc.so.6
+
+--- 30000000 ns (0.43%), 3 samples
+  [ 0] void OopOopIterateBackwardsDispatch<PSPushContentsClosure>::Table::oop_oop_iterate_backwards<InstanceKlass, narrowOop>
+  [ 1] oopDesc* PSPromotionManager::copy_unmarked_to_survivor_space<false>
+  [ 2] PSPromotionManager::drain_stacks
+  [ 3] steal_work
+  [ 4] ScavengeRootsTask::work
+  [ 5] WorkerThread::run
+  [ 6] Thread::call_run
+  [ 7] thread_native_entry
+  [ 8] /usr/lib/aarch64-linux-gnu/libc.so.6
+  [ 9] /usr/lib/aarch64-linux-gnu/libc.so.6
+
+--- 30000000 ns (0.43%), 3 samples
+  [ 0] java.util.RegularEnumSet$EnumSetIterator.next
+  [ 1] java.util.AbstractCollection.toArray
+  [ 2] java.util.ArrayList.<init>
+  [ 3] org.spec.jbb.core.collections.CollectionUtils.elementsAsList
+  [ 4] org.spec.jbb.hq.tx.SupermarketAudit.analyze
+  [ 5] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [ 6] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [ 7] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 8] org.spec.jbb.hq.HQ.execute
+  [ 9] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [10] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [11] java.util.concurrent.ForkJoinTask.doExec
+  [12] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [13] java.util.concurrent.ForkJoinPool.runWorker
+  [14] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 30000000 ns (0.43%), 3 samples
+  [ 0] java.lang.Long.equals
+  [ 1] java.util.HashMap.getNode
+  [ 2] java.util.HashMap.get
+  [ 3] org.spec.jbb.core.collections.HashMultiSet.update
+  [ 4] org.spec.jbb.core.collections.AbstractMultiSet.addAll
+  [ 5] org.spec.jbb.hq.tx.AssociativityOfCategoryTransaction.execute
+  [ 6] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 7] org.spec.jbb.hq.HQ.execute
+  [ 8] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 9] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [10] java.util.concurrent.ForkJoinTask.doExec
+  [11] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [12] java.util.concurrent.ForkJoinPool.runWorker
+  [13] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 30000000 ns (0.43%), 3 samples
+  [ 0] java.util.concurrent.ConcurrentHashMap.get
+  [ 1] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.lookup
+  [ 2] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.lookupOrFail
+  [ 3] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.reserve
+  [ 4] org.spec.jbb.sm.tx.AbstractSMTransaction.reserveProduct
+  [ 5] org.spec.jbb.sm.tx.ReserveInventoryTransaction.execute
+  [ 6] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 7] org.spec.jbb.sm.SM.execute
+  [ 8] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 9] org.spec.jbb.core.threadpools.AbstractPool.process
+  [10] org.spec.jbb.core.threadpools.AbstractPool.processLocally
+  [11] org.spec.jbb.core.threadpools.EmptyMultiPool.processLocally
+  [12] org.spec.jbb.core.executor.AbstractBatchExecutor.handle
+  [13] org.spec.jbb.core.comm.Interconnect$Downlink.acceptRequest
+  [14] org.spec.jbb.core.comm.Interconnect$Downlink.accept
+  [15] org.spec.jbb.core.comm.Interconnect.forward
+  [16] org.spec.jbb.core.comm.Interconnect.access$700
+  [17] org.spec.jbb.core.comm.Interconnect$UplinkImpl.packetSend
+  [18] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [19] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [20] org.spec.jbb.core.tx.TransactionContext.sendRequest
+  [21] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.reserveInventoryRequest
+  [22] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.reserveInventory
+  [23] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.doPurchase
+  [24] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [25] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [26] org.spec.jbb.sm.SM.execute
+  [27] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [28] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [29] java.util.concurrent.ForkJoinTask.doExec
+  [30] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [31] java.util.concurrent.ForkJoinPool.runWorker
+  [32] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 30000000 ns (0.43%), 3 samples
+  [ 0] java.util.concurrent.ConcurrentHashMap.get
+  [ 1] org.spec.jbb.core.collections.ConcurrentMultiMap.get
+  [ 2] org.spec.jbb.core.collections.ConcurrentMultiMap.get
+  [ 3] org.spec.jbb.sm.advertisement.Advertisements.getAdvertisements
+  [ 4] org.spec.jbb.sm.tx.InStorePurchaseTransaction.doPurchase
+  [ 5] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 6] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 7] org.spec.jbb.sm.SM.execute
+  [ 8] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 9] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [10] java.util.concurrent.ForkJoinTask.doExec
+  [11] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [12] java.util.concurrent.ForkJoinPool.runWorker
+  [13] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 30000000 ns (0.43%), 3 samples
+  [ 0] pthread_cond_signal
+  [ 1] Unsafe_Unpark
+  [ 2] jdk.internal.misc.Unsafe.unpark
+  [ 3] java.util.concurrent.locks.LockSupport.unpark
+  [ 4] java.util.concurrent.ForkJoinTask.signalWaiters
+  [ 5] java.util.concurrent.ForkJoinTask.setDone
+  [ 6] java.util.concurrent.ForkJoinTask.complete
+  [ 7] org.spec.jbb.core.threadpools.ForkJoinBatchTask.upwardJoin
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 9] java.util.concurrent.ForkJoinTask.doExec
+  [10] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [11] java.util.concurrent.ForkJoinPool.runWorker
+  [12] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 30000000 ns (0.43%), 3 samples
+  [ 0] java.lang.Long.equals
+  [ 1] java.util.HashMap.getNode
+  [ 2] java.util.HashMap.get
+  [ 3] org.spec.jbb.core.collections.HashMultiSet.update
+  [ 4] org.spec.jbb.core.collections.AbstractMultiSet.addAll
+  [ 5] org.spec.jbb.hq.tx.AssociativityOfCategoryTransaction.execute
+  [ 6] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 7] org.spec.jbb.hq.HQ.execute
+  [ 8] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 9] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [10] java.util.concurrent.ForkJoinTask.doExec
+  [11] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [12] java.util.concurrent.ForkJoinPool.runWorker
+  [13] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 30000000 ns (0.43%), 3 samples
+  [ 0] java.util.HashMap.putVal
+  [ 1] java.util.HashMap.put
+  [ 2] org.spec.jbb.core.collections.HashMultiSet.update
+  [ 3] org.spec.jbb.core.collections.AbstractMultiSet.add
+  [ 4] org.spec.jbb.hq.tx.SupermarketAudit.summarizeReceipt
+  [ 5] org.spec.jbb.hq.tx.SupermarketAudit.collect
+  [ 6] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [ 7] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [ 8] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 9] org.spec.jbb.hq.HQ.execute
+  [10] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [11] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [12] java.util.concurrent.ForkJoinTask.doExec
+  [13] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [14] java.util.concurrent.ForkJoinPool.runWorker
+  [15] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 30000000 ns (0.43%), 3 samples
+  [ 0] java.util.concurrent.ConcurrentHashMap.get
+  [ 1] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.lookup
+  [ 2] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.lookupOrFail
+  [ 3] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.reserve
+  [ 4] org.spec.jbb.sm.tx.AbstractSMTransaction.reserveProduct
+  [ 5] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.reserveInventory
+  [ 6] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.doPurchase
+  [ 7] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 8] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 9] org.spec.jbb.sm.SM.execute
+  [10] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [11] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [12] java.util.concurrent.ForkJoinTask.doExec
+  [13] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [14] java.util.concurrent.ForkJoinPool.runWorker
+  [15] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 30000000 ns (0.43%), 3 samples
+  [ 0] java.lang.Long.equals
+  [ 1] java.util.HashMap.getNode
+  [ 2] java.util.HashMap.get
+  [ 3] org.spec.jbb.core.collections.HashMultiSet.update
+  [ 4] org.spec.jbb.core.collections.AbstractMultiSet.addAll
+  [ 5] org.spec.jbb.hq.tx.AssociativityOfCategoryTransaction.execute
+  [ 6] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 7] org.spec.jbb.hq.HQ.execute
+  [ 8] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 9] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [10] java.util.concurrent.ForkJoinTask.doExec
+  [11] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [12] java.util.concurrent.ForkJoinPool.runWorker
+  [13] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 30000000 ns (0.43%), 2 samples
+  [ 0] java.util.concurrent.ConcurrentHashMap.get
+  [ 1] org.spec.jbb.core.collections.ConcurrentCreateHashMap.getOrCreate
+  [ 2] org.spec.jbb.hq.db.Storage.adjustSupermarketInventory
+  [ 3] org.spec.jbb.hq.HQ.adjustSupermarketInventory
+  [ 4] org.spec.jbb.hq.tx.PurchaseReceiptTransaction.execute
+  [ 5] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 6] org.spec.jbb.hq.HQ.execute
+  [ 7] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 9] java.util.concurrent.ForkJoinTask.doExec
+  [10] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [11] java.util.concurrent.ForkJoinPool.runWorker
+  [12] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 30000000 ns (0.43%), 3 samples
+  [ 0] org.spec.jbb.sm.tx.AbstractSMTransaction.resolveProduct
+  [ 1] org.spec.jbb.sm.tx.AbstractSMTransaction.moveOut
+  [ 2] org.spec.jbb.sm.tx.InStorePurchaseTransaction.doCheckout
+  [ 3] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 4] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 5] org.spec.jbb.sm.SM.execute
+  [ 6] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 7] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 8] java.util.concurrent.ForkJoinTask.doExec
+  [ 9] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [10] java.util.concurrent.ForkJoinPool.runWorker
+  [11] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 30000000 ns (0.43%), 3 samples
+  [ 0] java.util.HashMap.getNode
+  [ 1] java.util.HashMap.containsKey
+  [ 2] java.util.HashSet.contains
+  [ 3] java.util.Collections$UnmodifiableCollection.contains
+  [ 4] org.spec.jbb.hq.tx.AssociativityOfCategoryTransaction.execute
+  [ 5] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 6] org.spec.jbb.hq.HQ.execute
+  [ 7] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 9] java.util.concurrent.ForkJoinTask.doExec
+  [10] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [11] java.util.concurrent.ForkJoinPool.runWorker
+  [12] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 30000000 ns (0.43%), 3 samples
+  [ 0] java.util.HashMap.getNode
+  [ 1] java.util.HashMap.get
+  [ 2] org.spec.jbb.core.collections.CreateHashMap.getOrCreate
+  [ 3] org.spec.jbb.core.collections.UpdateHashMap.update
+  [ 4] org.spec.jbb.hq.tx.SupermarketAudit.summarizeReceipt
+  [ 5] org.spec.jbb.hq.tx.SupermarketAudit.collect
+  [ 6] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [ 7] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [ 8] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 9] org.spec.jbb.hq.HQ.execute
+  [10] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [11] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [12] java.util.concurrent.ForkJoinTask.doExec
+  [13] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [14] java.util.concurrent.ForkJoinPool.runWorker
+  [15] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 30000000 ns (0.43%), 3 samples
+  [ 0] java.util.HashMap.resize
+  [ 1] java.util.HashMap.putVal
+  [ 2] java.util.HashMap.put
+  [ 3] org.spec.jbb.core.collections.HashMultiSet.update
+  [ 4] org.spec.jbb.core.collections.AbstractMultiSet.add
+  [ 5] org.spec.jbb.hq.tx.SupermarketAudit.summarizeReceipt
+  [ 6] org.spec.jbb.hq.tx.SupermarketAudit.collect
+  [ 7] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [ 8] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [ 9] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [10] org.spec.jbb.hq.HQ.execute
+  [11] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [12] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [13] java.util.concurrent.ForkJoinTask.doExec
+  [14] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [15] java.util.concurrent.ForkJoinPool.runWorker
+  [16] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 30000000 ns (0.43%), 3 samples
+  [ 0] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 1] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 2] org.spec.jbb.sm.SM.execute
+  [ 3] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 4] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 5] java.util.concurrent.ForkJoinTask.doExec
+  [ 6] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [ 7] java.util.concurrent.ForkJoinPool.runWorker
+  [ 8] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 30000000 ns (0.43%), 1 sample
+  [ 0] com.sun.org.apache.xerces.internal.impl.XMLEntityManager.reset
+  [ 1] com.sun.org.apache.xerces.internal.parsers.XML11Configuration.resetCommon
+  [ 2] com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse
+  [ 3] com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse
+  [ 4] com.sun.org.apache.xerces.internal.parsers.XMLParser.parse
+  [ 5] com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse
+  [ 6] com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse
+  [ 7] com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal0
+  [ 8] com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal
+  [ 9] javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal
+  [10] javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal
+  [11] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertUp
+  [12] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertUp
+  [13] org.spec.jbb.core.comm.transport.TransportPipeline.convertUp
+  [14] org.spec.jbb.core.comm.Interconnect$Downlink.acceptMessage
+  [15] org.spec.jbb.core.comm.Interconnect$Downlink.accept
+  [16] org.spec.jbb.core.comm.Interconnect.forward
+  [17] org.spec.jbb.core.comm.Interconnect.access$700
+  [18] org.spec.jbb.core.comm.Interconnect$UplinkImpl.packetSend
+  [19] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [20] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [21] org.spec.jbb.core.tx.TransactionContext.sendMessage
+  [22] org.spec.jbb.sm.tx.InventoryReplenishOperation.execute
+  [23] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [24] org.spec.jbb.sm.SM.execute
+  [25] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [26] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [27] java.util.concurrent.ForkJoinTask.doExec
+  [28] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [29] java.util.concurrent.ForkJoinPool.runWorker
+  [30] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.HashMap.putVal
+  [ 1] java.util.HashMap.put
+  [ 2] org.spec.jbb.core.collections.HashMultiMap.getOrCreate
+  [ 3] org.spec.jbb.core.collections.AbstractMultiMap.put
+  [ 4] org.spec.jbb.sm.ReceiptBuilder.build
+  [ 5] org.spec.jbb.sm.tx.InStorePurchaseTransaction.doCheckout
+  [ 6] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 7] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 8] org.spec.jbb.sm.SM.execute
+  [ 9] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [10] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [11] java.util.concurrent.ForkJoinTask.doExec
+  [12] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [13] java.util.concurrent.ForkJoinPool.runWorker
+  [14] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.HashMap$HashIterator.nextNode
+  [ 1] java.util.HashMap$KeyIterator.next
+  [ 2] java.util.Collections$UnmodifiableCollection$1.next
+  [ 3] org.spec.jbb.sm.advertisement.Advertisements.getAdvertisements
+  [ 4] org.spec.jbb.sm.tx.InStorePurchaseTransaction.doPurchase
+  [ 5] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 6] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 7] org.spec.jbb.sm.SM.execute
+  [ 8] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 9] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [10] java.util.concurrent.ForkJoinTask.doExec
+  [11] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [12] java.util.concurrent.ForkJoinPool.runWorker
+  [13] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.HashMap.resize
+  [ 1] java.util.HashMap.putVal
+  [ 2] java.util.HashMap.put
+  [ 3] org.spec.jbb.core.collections.HashMultiSet.update
+  [ 4] org.spec.jbb.core.collections.AbstractMultiSet.addAll
+  [ 5] org.spec.jbb.hq.tx.AssociativityOfCategoryTransaction.execute
+  [ 6] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 7] org.spec.jbb.hq.HQ.execute
+  [ 8] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 9] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [10] java.util.concurrent.ForkJoinTask.doExec
+  [11] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [12] java.util.concurrent.ForkJoinPool.runWorker
+  [13] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.HashMap.putVal
+  [ 1] java.util.HashMap.put
+  [ 2] org.spec.jbb.core.collections.HashMultiSet.update
+  [ 3] org.spec.jbb.core.collections.AbstractMultiSet.add
+  [ 4] org.spec.jbb.hq.tx.SupermarketAudit.summarizeReceipt
+  [ 5] org.spec.jbb.hq.tx.SupermarketAudit.collect
+  [ 6] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [ 7] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [ 8] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 9] org.spec.jbb.hq.HQ.execute
+  [10] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [11] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [12] java.util.concurrent.ForkJoinTask.doExec
+  [13] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [14] java.util.concurrent.ForkJoinPool.runWorker
+  [15] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.TimSort.binarySort
+  [ 1] java.util.TimSort.sort
+  [ 2] java.util.Arrays.sort
+  [ 3] java.util.ArrayList.sortRange
+  [ 4] java.util.ArrayList.sort
+  [ 5] java.util.Collections.sort
+  [ 6] org.spec.jbb.core.collections.CollectionUtils.elementsAsList
+  [ 7] org.spec.jbb.hq.tx.AssociativityOfCategoryTransaction.execute
+  [ 8] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 9] org.spec.jbb.hq.HQ.execute
+  [10] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [11] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [12] java.util.concurrent.ForkJoinTask.doExec
+  [13] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [14] java.util.concurrent.ForkJoinPool.runWorker
+  [15] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] JVM_LatestUserDefinedLoader
+  [ 1] jdk.internal.misc.VM.latestUserDefinedLoader0
+  [ 2] jdk.internal.misc.VM.latestUserDefinedLoader
+  [ 3] java.io.ObjectInputStream.latestUserDefinedLoader
+  [ 4] java.io.ObjectInputStream.resolveClass
+  [ 5] java.io.ObjectInputStream.readNonProxyDesc
+  [ 6] java.io.ObjectInputStream.readClassDesc
+  [ 7] java.io.ObjectInputStream.readArray
+  [ 8] java.io.ObjectInputStream.readObject0
+  [ 9] java.io.ObjectInputStream$FieldValues.<init>
+  [10] java.io.ObjectInputStream.readFields
+  [11] java.math.BigInteger.readObject
+  [12] java.lang.invoke.LambdaForm$DMH.0x00003ff80107d000.invokeSpecial
+  [13] java.lang.invoke.LambdaForm$MH.0x00003ff8011b2400.invoke
+  [14] java.lang.invoke.Invokers$Holder.invokeExact_MT
+  [15] jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl
+  [16] jdk.internal.reflect.DirectMethodHandleAccessor.invoke
+  [17] java.lang.reflect.Method.invoke
+  [18] java.io.ObjectStreamClass.invokeReadObject
+  [19] java.io.ObjectInputStream.readSerialData
+  [20] java.io.ObjectInputStream.readOrdinaryObject
+  [21] java.io.ObjectInputStream.readObject0
+  [22] java.io.ObjectInputStream$FieldValues.<init>
+  [23] java.io.ObjectInputStream.readFields
+  [24] java.math.BigDecimal.readObject
+  [25] java.lang.invoke.LambdaForm$DMH.0x00003ff80107d000.invokeSpecial
+  [26] java.lang.invoke.LambdaForm$MH.0x00003ff8011b1800.invoke
+  [27] java.lang.invoke.Invokers$Holder.invokeExact_MT
+  [28] jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl
+  [29] jdk.internal.reflect.DirectMethodHandleAccessor.invoke
+  [30] java.lang.reflect.Method.invoke
+  [31] java.io.ObjectStreamClass.invokeReadObject
+  [32] java.io.ObjectInputStream.readSerialData
+  [33] java.io.ObjectInputStream.readOrdinaryObject
+  [34] java.io.ObjectInputStream.readObject0
+  [35] java.io.ObjectInputStream$FieldValues.<init>
+  [36] java.io.ObjectInputStream.readSerialData
+  [37] java.io.ObjectInputStream.readOrdinaryObject
+  [38] java.io.ObjectInputStream.readObject0
+  [39] java.io.ObjectInputStream$FieldValues.<init>
+  [40] java.io.ObjectInputStream.readSerialData
+  [41] java.io.ObjectInputStream.readOrdinaryObject
+  [42] java.io.ObjectInputStream.readObject0
+  [43] java.io.ObjectInputStream$FieldValues.<init>
+  [44] java.io.ObjectInputStream.readSerialData
+  [45] java.io.ObjectInputStream.readOrdinaryObject
+  [46] java.io.ObjectInputStream.readObject0
+  [47] java.io.ObjectInputStream.readObject
+  [48] java.io.ObjectInputStream.readObject
+  [49] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [50] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [51] org.spec.jbb.core.comm.transport.TransportPipeline.convertUp
+  [52] org.spec.jbb.core.comm.Interconnect$Downlink.acceptRequest
+  [53] org.spec.jbb.core.comm.Interconnect$Downlink.accept
+  [54] org.spec.jbb.core.comm.Interconnect.forward
+  [55] org.spec.jbb.core.comm.Interconnect.access$700
+  [56] org.spec.jbb.core.comm.Interconnect$UplinkImpl.packetSend
+  [57] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [58] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [59] org.spec.jbb.core.tx.TransactionContext.sendRequest
+  [60] org.spec.jbb.sm.tx.InstallmentPurchaseTransaction.doCheckout
+  [61] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [62] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [63] org.spec.jbb.sm.SM.execute
+  [64] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [65] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [66] java.util.concurrent.ForkJoinTask.doExec
+  [67] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [68] java.util.concurrent.ForkJoinPool.runWorker
+  [69] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.concurrent.ConcurrentHashMap.get
+  [ 1] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.lookup
+  [ 2] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.lookupOrFail
+  [ 3] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.moveOut
+  [ 4] org.spec.jbb.sm.tx.AbstractSMTransaction.moveOut
+  [ 5] org.spec.jbb.sm.tx.InStorePurchaseTransaction.doCheckout
+  [ 6] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 7] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 8] org.spec.jbb.sm.SM.execute
+  [ 9] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [10] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [11] java.util.concurrent.ForkJoinTask.doExec
+  [12] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [13] java.util.concurrent.ForkJoinPool.runWorker
+  [14] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.concurrent.ConcurrentHashMap.get
+  [ 1] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.lookup
+  [ 2] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.lookupOrFail
+  [ 3] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.reserve
+  [ 4] org.spec.jbb.sm.tx.AbstractSMTransaction.reserveProduct
+  [ 5] org.spec.jbb.sm.tx.ReserveInventoryTransaction.execute
+  [ 6] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 7] org.spec.jbb.sm.SM.execute
+  [ 8] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 9] org.spec.jbb.core.threadpools.AbstractPool.process
+  [10] org.spec.jbb.core.threadpools.AbstractPool.processLocally
+  [11] org.spec.jbb.core.threadpools.EmptyMultiPool.processLocally
+  [12] org.spec.jbb.core.executor.AbstractBatchExecutor.handle
+  [13] org.spec.jbb.core.comm.Interconnect$Downlink.acceptRequest
+  [14] org.spec.jbb.core.comm.Interconnect$Downlink.accept
+  [15] org.spec.jbb.core.comm.Interconnect.forward
+  [16] org.spec.jbb.core.comm.Interconnect.access$700
+  [17] org.spec.jbb.core.comm.Interconnect$UplinkImpl.packetSend
+  [18] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [19] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [20] org.spec.jbb.core.tx.TransactionContext.sendRequest
+  [21] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.reserveInventoryRequest
+  [22] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.reserveInventory
+  [23] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.doPurchase
+  [24] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [25] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [26] org.spec.jbb.sm.SM.execute
+  [27] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [28] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [29] java.util.concurrent.ForkJoinTask.doExec
+  [30] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [31] java.util.concurrent.ForkJoinPool.runWorker
+  [32] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.HashMap.getNode
+  [ 1] java.util.HashMap.containsKey
+  [ 2] java.util.HashSet.contains
+  [ 3] org.spec.jbb.hq.tx.AssociativityOfProductTransaction.execute
+  [ 4] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 5] org.spec.jbb.hq.HQ.execute
+  [ 6] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 7] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 8] java.util.concurrent.ForkJoinTask.doExec
+  [ 9] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [10] java.util.concurrent.ForkJoinPool.runWorker
+  [11] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 1 sample
+  [ 0] java.util.HashMap.putVal
+  [ 1] java.util.HashMap.put
+  [ 2] java.util.HashSet.add
+  [ 3] org.spec.jbb.sm.ReceiptBuilder.build
+  [ 4] org.spec.jbb.sm.tx.InStorePurchaseTransaction.doCheckout
+  [ 5] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 6] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 7] org.spec.jbb.sm.SM.execute
+  [ 8] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 9] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [10] java.util.concurrent.ForkJoinTask.doExec
+  [11] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [12] java.util.concurrent.ForkJoinPool.runWorker
+  [13] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.RegularEnumSet$EnumSetIterator.next
+  [ 1] java.util.AbstractCollection.toArray
+  [ 2] java.util.ArrayList.<init>
+  [ 3] org.spec.jbb.core.collections.CollectionUtils.elementsAsList
+  [ 4] org.spec.jbb.hq.tx.AssociativityOfCategoryTransaction.execute
+  [ 5] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 6] org.spec.jbb.hq.HQ.execute
+  [ 7] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 9] java.util.concurrent.ForkJoinTask.doExec
+  [10] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [11] java.util.concurrent.ForkJoinPool.runWorker
+  [12] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 1 sample
+  [ 0] vframeStreamCommon::fill_from_frame
+  [ 1] vframeStreamCommon::next
+  [ 2] JVM_LatestUserDefinedLoader
+  [ 3] jdk.internal.misc.VM.latestUserDefinedLoader0
+  [ 4] jdk.internal.misc.VM.latestUserDefinedLoader
+  [ 5] java.io.ObjectInputStream.latestUserDefinedLoader
+  [ 6] java.io.ObjectInputStream.resolveClass
+  [ 7] java.io.ObjectInputStream.readNonProxyDesc
+  [ 8] java.io.ObjectInputStream.readClassDesc
+  [ 9] java.io.ObjectInputStream.readOrdinaryObject
+  [10] java.io.ObjectInputStream.readObject0
+  [11] java.io.ObjectInputStream$FieldValues.<init>
+  [12] java.io.ObjectInputStream.readSerialData
+  [13] java.io.ObjectInputStream.readOrdinaryObject
+  [14] java.io.ObjectInputStream.readObject0
+  [15] java.io.ObjectInputStream.readObject
+  [16] java.io.ObjectInputStream.readObject
+  [17] java.util.ArrayList.readObject
+  [18] java.lang.invoke.LambdaForm$DMH.0x00003ff80107d000.invokeSpecial
+  [19] java.lang.invoke.LambdaForm$MH.0x00003ff8011b4000.invoke
+  [20] java.lang.invoke.Invokers$Holder.invokeExact_MT
+  [21] jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl
+  [22] jdk.internal.reflect.DirectMethodHandleAccessor.invoke
+  [23] java.lang.reflect.Method.invoke
+  [24] java.io.ObjectStreamClass.invokeReadObject
+  [25] java.io.ObjectInputStream.readSerialData
+  [26] java.io.ObjectInputStream.readOrdinaryObject
+  [27] java.io.ObjectInputStream.readObject0
+  [28] java.io.ObjectInputStream$FieldValues.<init>
+  [29] java.io.ObjectInputStream.readSerialData
+  [30] java.io.ObjectInputStream.readOrdinaryObject
+  [31] java.io.ObjectInputStream.readObject0
+  [32] java.io.ObjectInputStream.readObject
+  [33] java.io.ObjectInputStream.readObject
+  [34] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [35] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [36] org.spec.jbb.core.comm.transport.TransportPipeline.convertUp
+  [37] org.spec.jbb.core.comm.Interconnect$UplinkImpl.unmarshalResponse
+  [38] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [39] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [40] org.spec.jbb.core.tx.TransactionContext.sendRequest
+  [41] org.spec.jbb.sm.SM$1.read
+  [42] org.spec.jbb.sm.SM$1.read
+  [43] org.spec.jbb.core.cache.BoundedWriteBackCache.get
+  [44] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.getCustomerProfile
+  [45] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [46] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [47] org.spec.jbb.sm.SM.execute
+  [48] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [49] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [50] java.util.concurrent.ForkJoinTask.doExec
+  [51] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [52] java.util.concurrent.ForkJoinPool.runWorker
+  [53] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] pthread_cond_signal
+  [ 1] Unsafe_Unpark
+  [ 2] jdk.internal.misc.Unsafe.unpark
+  [ 3] java.util.concurrent.ForkJoinPool.signalWork
+  [ 4] java.util.concurrent.ForkJoinPool$WorkQueue.push
+  [ 5] java.util.concurrent.ForkJoinPool.poolSubmit
+  [ 6] java.util.concurrent.ForkJoinPool.submit
+  [ 7] org.spec.jbb.core.threadpools.ForkJoinThreadPool.submitBatch
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinThreadPool.forceBatch
+  [ 9] org.spec.jbb.core.threadpools.EmptyMultiPool.forceBatch
+  [10] org.spec.jbb.core.executor.AbstractBatchExecutor.handleMessage
+  [11] org.spec.jbb.core.comm.Interconnect$Downlink.acceptMessage
+  [12] org.spec.jbb.core.comm.Interconnect$Downlink.accept
+  [13] org.spec.jbb.core.comm.Interconnect.forward
+  [14] org.spec.jbb.core.comm.Interconnect.access$700
+  [15] org.spec.jbb.core.comm.Interconnect$UplinkImpl.packetSend
+  [16] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [17] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [18] org.spec.jbb.core.tx.TransactionContext.sendMessage
+  [19] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.doCheckout
+  [20] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [21] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [22] org.spec.jbb.sm.SM.execute
+  [23] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [24] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [25] java.util.concurrent.ForkJoinTask.doExec
+  [26] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [27] java.util.concurrent.ForkJoinPool.runWorker
+  [28] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 1 sample
+  [ 0] com.sun.org.apache.xerces.internal.impl.XMLEntityScanner.scanQName
+  [ 1] com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.scanStartElement
+  [ 2] com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next
+  [ 3] com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next
+  [ 4] com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.next
+  [ 5] com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument
+  [ 6] com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse
+  [ 7] com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse
+  [ 8] com.sun.org.apache.xerces.internal.parsers.XMLParser.parse
+  [ 9] com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse
+  [10] com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse
+  [11] com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal0
+  [12] com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal
+  [13] javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal
+  [14] javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal
+  [15] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertUp
+  [16] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertUp
+  [17] org.spec.jbb.core.comm.transport.TransportPipeline.convertUp
+  [18] org.spec.jbb.core.comm.Interconnect$Downlink.acceptMessage
+  [19] org.spec.jbb.core.comm.Interconnect$Downlink.accept
+  [20] org.spec.jbb.core.comm.Interconnect.forward
+  [21] org.spec.jbb.core.comm.Interconnect.access$700
+  [22] org.spec.jbb.core.comm.Interconnect$UplinkImpl.packetSend
+  [23] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [24] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [25] org.spec.jbb.core.tx.TransactionContext.sendMessage
+  [26] org.spec.jbb.sp.tx.SupplyProductOperation.execute
+  [27] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [28] org.spec.jbb.sp.SP.execute
+  [29] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [30] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [31] java.util.concurrent.ForkJoinTask.doExec
+  [32] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [33] java.util.concurrent.ForkJoinPool.runWorker
+  [34] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.HashMap.putVal
+  [ 1] java.util.HashMap.put
+  [ 2] java.util.HashSet.add
+  [ 3] org.spec.jbb.sm.ReceiptBuilder.build
+  [ 4] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.doCheckout
+  [ 5] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 6] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 7] org.spec.jbb.sm.SM.execute
+  [ 8] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 9] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [10] java.util.concurrent.ForkJoinTask.doExec
+  [11] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [12] java.util.concurrent.ForkJoinPool.runWorker
+  [13] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.concurrent.ConcurrentHashMap.get
+  [ 1] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.lookup
+  [ 2] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.getDiscount
+  [ 3] org.spec.jbb.sm.tx.InStorePurchaseTransaction.doPurchase
+  [ 4] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 5] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 6] org.spec.jbb.sm.SM.execute
+  [ 7] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 9] java.util.concurrent.ForkJoinTask.doExec
+  [10] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [11] java.util.concurrent.ForkJoinPool.runWorker
+  [12] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 1 sample
+  [ 0] java.lang.ThreadLocal$ThreadLocalMap.getEntry
+  [ 1] java.lang.ThreadLocal.get
+  [ 2] java.lang.ThreadLocal.get
+  [ 3] com.sun.xml.bind.v2.runtime.Coordinator.pushCoordinator
+  [ 4] com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext.text
+  [ 5] com.sun.xml.bind.v2.runtime.unmarshaller.SAXConnector.processText
+  [ 6] com.sun.xml.bind.v2.runtime.unmarshaller.SAXConnector.endElement
+  [ 7] com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.endElement
+  [ 8] com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanEndElement
+  [ 9] com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next
+  [10] com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next
+  [11] com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.next
+  [12] com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument
+  [13] com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse
+  [14] com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse
+  [15] com.sun.org.apache.xerces.internal.parsers.XMLParser.parse
+  [16] com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse
+  [17] com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse
+  [18] com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal0
+  [19] com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal
+  [20] javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal
+  [21] javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal
+  [22] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertUp
+  [23] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertUp
+  [24] org.spec.jbb.core.comm.transport.TransportPipeline.convertUp
+  [25] org.spec.jbb.core.comm.Interconnect$Downlink.acceptMessage
+  [26] org.spec.jbb.core.comm.Interconnect$Downlink.accept
+  [27] org.spec.jbb.core.comm.Interconnect.forward
+  [28] org.spec.jbb.core.comm.Interconnect.access$700
+  [29] org.spec.jbb.core.comm.Interconnect$UplinkImpl.packetSend
+  [30] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [31] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [32] org.spec.jbb.core.tx.TransactionContext.sendMessage
+  [33] org.spec.jbb.sm.tx.InventoryReplenishOperation.execute
+  [34] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [35] org.spec.jbb.sm.SM.execute
+  [36] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [37] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [38] java.util.concurrent.ForkJoinTask.doExec
+  [39] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [40] java.util.concurrent.ForkJoinPool.runWorker
+  [41] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.concurrent.ConcurrentHashMap.get
+  [ 1] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.lookup
+  [ 2] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.lookupOrFail
+  [ 3] org.spec.jbb.sm.inventory.LockedRandomBarcodeInventory.reserve
+  [ 4] org.spec.jbb.sm.tx.AbstractSMTransaction.reserveProduct
+  [ 5] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.reserveInventory
+  [ 6] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.doPurchase
+  [ 7] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 8] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 9] org.spec.jbb.sm.SM.execute
+  [10] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [11] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [12] java.util.concurrent.ForkJoinTask.doExec
+  [13] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [14] java.util.concurrent.ForkJoinPool.runWorker
+  [15] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] void OopOopIterateBackwardsDispatch<PSPushContentsClosure>::Table::oop_oop_iterate_backwards<ObjArrayKlass, narrowOop>
+  [ 1] oopDesc* PSPromotionManager::copy_unmarked_to_survivor_space<false>
+  [ 2] PSPromotionManager::drain_stacks
+  [ 3] steal_work
+  [ 4] ScavengeRootsTask::work
+  [ 5] WorkerThread::run
+  [ 6] Thread::call_run
+  [ 7] thread_native_entry
+  [ 8] /usr/lib/aarch64-linux-gnu/libc.so.6
+  [ 9] /usr/lib/aarch64-linux-gnu/libc.so.6
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.HashMap$HashIterator.<init>
+  [ 1] java.util.HashMap$KeyIterator.<init>
+  [ 2] java.util.HashMap$KeySet.iterator
+  [ 3] java.util.HashSet.iterator
+  [ 4] org.spec.jbb.hq.tx.AssociativityOfCategoryTransaction.execute
+  [ 5] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 6] org.spec.jbb.hq.HQ.execute
+  [ 7] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 9] java.util.concurrent.ForkJoinTask.doExec
+  [10] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [11] java.util.concurrent.ForkJoinPool.runWorker
+  [12] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] JVM_LatestUserDefinedLoader
+  [ 1] jdk.internal.misc.VM.latestUserDefinedLoader0
+  [ 2] jdk.internal.misc.VM.latestUserDefinedLoader
+  [ 3] java.io.ObjectInputStream.latestUserDefinedLoader
+  [ 4] java.io.ObjectInputStream.resolveClass
+  [ 5] java.io.ObjectInputStream.readNonProxyDesc
+  [ 6] java.io.ObjectInputStream.readClassDesc
+  [ 7] java.io.ObjectInputStream.readOrdinaryObject
+  [ 8] java.io.ObjectInputStream.readObject0
+  [ 9] java.io.ObjectInputStream$FieldValues.<init>
+  [10] java.io.ObjectInputStream.readSerialData
+  [11] java.io.ObjectInputStream.readOrdinaryObject
+  [12] java.io.ObjectInputStream.readObject0
+  [13] java.io.ObjectInputStream.readObject
+  [14] java.io.ObjectInputStream.readObject
+  [15] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [16] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [17] org.spec.jbb.core.comm.transport.TransportPipeline.convertUp
+  [18] org.spec.jbb.core.comm.Interconnect$Downlink.acceptRequest
+  [19] org.spec.jbb.core.comm.Interconnect$Downlink.accept
+  [20] org.spec.jbb.core.comm.Interconnect.forward
+  [21] org.spec.jbb.core.comm.Interconnect.access$700
+  [22] org.spec.jbb.core.comm.Interconnect$UplinkImpl.packetSend
+  [23] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [24] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [25] org.spec.jbb.core.tx.TransactionContext.sendRequest
+  [26] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.doCheckout
+  [27] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [28] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [29] org.spec.jbb.sm.SM.execute
+  [30] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [31] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [32] java.util.concurrent.ForkJoinTask.doExec
+  [33] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [34] java.util.concurrent.ForkJoinPool.runWorker
+  [35] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 1 sample
+  [ 0] java.lang.String.startsWith
+  [ 1] java.lang.String.startsWith
+  [ 2] com.sun.org.apache.xerces.internal.parsers.XML11Configuration.checkProperty
+  [ 3] com.sun.org.apache.xerces.internal.util.ParserConfigurationSettings.setProperty
+  [ 4] com.sun.org.apache.xerces.internal.parsers.XML11Configuration.setProperty
+  [ 5] com.sun.org.apache.xerces.internal.parsers.XMLParser.initSecurityManager
+  [ 6] com.sun.org.apache.xerces.internal.parsers.XMLParser.parse
+  [ 7] com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse
+  [ 8] com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse
+  [ 9] com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal0
+  [10] com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal
+  [11] javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal
+  [12] javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal
+  [13] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertUp
+  [14] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertUp
+  [15] org.spec.jbb.core.comm.transport.TransportPipeline.convertUp
+  [16] org.spec.jbb.core.comm.Interconnect$Downlink.acceptMessage
+  [17] org.spec.jbb.core.comm.Interconnect$Downlink.accept
+  [18] org.spec.jbb.core.comm.Interconnect.forward
+  [19] org.spec.jbb.core.comm.Interconnect.access$700
+  [20] org.spec.jbb.core.comm.Interconnect$UplinkImpl.packetSend
+  [21] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [22] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [23] org.spec.jbb.core.tx.TransactionContext.sendMessage
+  [24] org.spec.jbb.sp.tx.SupplyProductOperation.execute
+  [25] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [26] org.spec.jbb.sp.SP.execute
+  [27] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [28] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [29] java.util.concurrent.ForkJoinTask.doExec
+  [30] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [31] java.util.concurrent.ForkJoinPool.runWorker
+  [32] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.concurrent.ConcurrentHashMap.get
+  [ 1] org.spec.jbb.core.collections.ConcurrentMultiMap.get
+  [ 2] org.spec.jbb.core.collections.ConcurrentMultiMap.get
+  [ 3] org.spec.jbb.sm.advertisement.Advertisements.getAdvertisements
+  [ 4] org.spec.jbb.sm.tx.InStorePurchaseTransaction.doPurchase
+  [ 5] org.spec.jbb.sm.tx.InstallmentPurchaseTransaction.doPurchase
+  [ 6] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 7] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 8] org.spec.jbb.sm.SM.execute
+  [ 9] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [10] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [11] java.util.concurrent.ForkJoinTask.doExec
+  [12] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [13] java.util.concurrent.ForkJoinPool.runWorker
+  [14] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] pthread_cond_signal
+  [ 1] Unsafe_Unpark
+  [ 2] jdk.internal.misc.Unsafe.unpark
+  [ 3] java.util.concurrent.locks.LockSupport.unpark
+  [ 4] java.util.concurrent.ForkJoinTask.signalWaiters
+  [ 5] java.util.concurrent.ForkJoinTask.setDone
+  [ 6] java.util.concurrent.ForkJoinTask.complete
+  [ 7] org.spec.jbb.core.threadpools.ForkJoinBatchTask.upwardJoin
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 9] java.util.concurrent.ForkJoinTask.doExec
+  [10] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [11] java.util.concurrent.ForkJoinPool.runWorker
+  [12] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] pthread_cond_signal
+  [ 1] Unsafe_Unpark
+  [ 2] jdk.internal.misc.Unsafe.unpark
+  [ 3] java.util.concurrent.ForkJoinPool.signalWork
+  [ 4] java.util.concurrent.ForkJoinPool$WorkQueue.push
+  [ 5] java.util.concurrent.ForkJoinPool.poolSubmit
+  [ 6] java.util.concurrent.ForkJoinPool.submit
+  [ 7] org.spec.jbb.core.threadpools.ForkJoinThreadPool.submitBatch
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinThreadPool.forceBatch
+  [ 9] org.spec.jbb.core.threadpools.EmptyMultiPool.forceBatch
+  [10] org.spec.jbb.core.executor.AbstractBatchExecutor.handleMessage
+  [11] org.spec.jbb.core.comm.Interconnect$Downlink.acceptMessage
+  [12] org.spec.jbb.core.comm.Interconnect$Downlink.accept
+  [13] org.spec.jbb.core.comm.Interconnect.forward
+  [14] org.spec.jbb.core.comm.Interconnect.access$700
+  [15] org.spec.jbb.core.comm.Interconnect$UplinkImpl.packetSend
+  [16] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [17] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [18] org.spec.jbb.core.tx.TransactionContext.sendMessage
+  [19] org.spec.jbb.sm.tx.InStorePurchaseTransaction.doCheckout
+  [20] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [21] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [22] org.spec.jbb.sm.SM.execute
+  [23] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [24] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [25] java.util.concurrent.ForkJoinTask.doExec
+  [26] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [27] java.util.concurrent.ForkJoinPool.runWorker
+  [28] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] arrayof_oop_arraycopy_stub (stub gen)
+  [ 1] java.util.TimSort.binarySort
+  [ 2] java.util.TimSort.sort
+  [ 3] java.util.Arrays.sort
+  [ 4] java.util.ArrayList.sortRange
+  [ 5] java.util.ArrayList.sort
+  [ 6] java.util.Collections.sort
+  [ 7] org.spec.jbb.core.collections.CollectionUtils.elementsAsList
+  [ 8] org.spec.jbb.hq.tx.SupermarketAudit.analyze
+  [ 9] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [10] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [11] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [12] org.spec.jbb.hq.HQ.execute
+  [13] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [14] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [15] java.util.concurrent.ForkJoinTask.doExec
+  [16] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [17] java.util.concurrent.ForkJoinPool.runWorker
+  [18] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 1 sample
+  [ 0] java.util.zip.ZipFile$ZipFileInflaterInputStream.fill
+  [ 1] java.util.zip.InflaterInputStream.read
+  [ 2] java.util.zip.InflaterInputStream.read
+  [ 3] java.io.FilterInputStream.read
+  [ 4] java.io.ObjectInputStream$PeekInputStream.peek
+  [ 5] java.io.ObjectInputStream$BlockDataInputStream.peek
+  [ 6] java.io.ObjectInputStream$BlockDataInputStream.peekByte
+  [ 7] java.io.ObjectInputStream.readObject0
+  [ 8] java.io.ObjectInputStream$FieldValues.<init>
+  [ 9] java.io.ObjectInputStream.readSerialData
+  [10] java.io.ObjectInputStream.readOrdinaryObject
+  [11] java.io.ObjectInputStream.readObject0
+  [12] java.io.ObjectInputStream.readArray
+  [13] java.io.ObjectInputStream.readObject0
+  [14] java.io.ObjectInputStream$FieldValues.<init>
+  [15] java.io.ObjectInputStream.defaultReadObject
+  [16] java.util.concurrent.ConcurrentHashMap.readObject
+  [17] java.lang.invoke.LambdaForm$DMH.0x00003ff80107d000.invokeSpecial
+  [18] java.lang.invoke.LambdaForm$MH.0x00003ff8011b6400.invoke
+  [19] java.lang.invoke.Invokers$Holder.invokeExact_MT
+  [20] jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl
+  [21] jdk.internal.reflect.DirectMethodHandleAccessor.invoke
+  [22] java.lang.reflect.Method.invoke
+  [23] java.io.ObjectStreamClass.invokeReadObject
+  [24] java.io.ObjectInputStream.readSerialData
+  [25] java.io.ObjectInputStream.readOrdinaryObject
+  [26] java.io.ObjectInputStream.readObject0
+  [27] java.io.ObjectInputStream$FieldValues.<init>
+  [28] java.io.ObjectInputStream.defaultReadObject
+  [29] org.spec.jbb.hq.entity.CustomerProfile.readObject
+  [30] java.lang.invoke.LambdaForm$DMH.0x00003ff80107d000.invokeSpecial
+  [31] java.lang.invoke.LambdaForm$MH.0x00003ff8011b5c00.invoke
+  [32] java.lang.invoke.Invokers$Holder.invokeExact_MT
+  [33] jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl
+  [34] jdk.internal.reflect.DirectMethodHandleAccessor.invoke
+  [35] java.lang.reflect.Method.invoke
+  [36] java.io.ObjectStreamClass.invokeReadObject
+  [37] java.io.ObjectInputStream.readSerialData
+  [38] java.io.ObjectInputStream.readOrdinaryObject
+  [39] java.io.ObjectInputStream.readObject0
+  [40] java.io.ObjectInputStream$FieldValues.<init>
+  [41] java.io.ObjectInputStream.readSerialData
+  [42] java.io.ObjectInputStream.readOrdinaryObject
+  [43] java.io.ObjectInputStream.readObject0
+  [44] java.io.ObjectInputStream.readObject
+  [45] java.io.ObjectInputStream.readObject
+  [46] java.util.ArrayList.readObject
+  [47] java.lang.invoke.LambdaForm$DMH.0x00003ff80107d000.invokeSpecial
+  [48] java.lang.invoke.LambdaForm$MH.0x00003ff8011b4000.invoke
+  [49] java.lang.invoke.Invokers$Holder.invokeExact_MT
+  [50] jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl
+  [51] jdk.internal.reflect.DirectMethodHandleAccessor.invoke
+  [52] java.lang.reflect.Method.invoke
+  [53] java.io.ObjectStreamClass.invokeReadObject
+  [54] java.io.ObjectInputStream.readSerialData
+  [55] java.io.ObjectInputStream.readOrdinaryObject
+  [56] java.io.ObjectInputStream.readObject0
+  [57] java.io.ObjectInputStream$FieldValues.<init>
+  [58] java.io.ObjectInputStream.readSerialData
+  [59] java.io.ObjectInputStream.readOrdinaryObject
+  [60] java.io.ObjectInputStream.readObject0
+  [61] java.io.ObjectInputStream.readObject
+  [62] java.io.ObjectInputStream.readObject
+  [63] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [64] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [65] org.spec.jbb.core.comm.transport.TransportPipeline.convertUp
+  [66] org.spec.jbb.core.comm.Interconnect$UplinkImpl.unmarshalResponse
+  [67] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [68] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [69] org.spec.jbb.core.tx.TransactionContext.sendRequest
+  [70] org.spec.jbb.sm.SM$1.read
+  [71] org.spec.jbb.sm.SM$1.read
+  [72] org.spec.jbb.core.cache.BoundedWriteBackCache.get
+  [73] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.getCustomerProfile
+  [74] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [75] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [76] org.spec.jbb.sm.SM.execute
+  [77] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [78] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [79] java.util.concurrent.ForkJoinTask.doExec
+  [80] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [81] java.util.concurrent.ForkJoinPool.runWorker
+  [82] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 1 sample
+  [ 0] com.sun.org.apache.xerces.internal.impl.XMLEntityManager.setupCurrentEntity
+  [ 1] com.sun.org.apache.xerces.internal.impl.XMLVersionDetector.determineDocVersion
+  [ 2] com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse
+  [ 3] com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse
+  [ 4] com.sun.org.apache.xerces.internal.parsers.XMLParser.parse
+  [ 5] com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse
+  [ 6] com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse
+  [ 7] com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal0
+  [ 8] com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal
+  [ 9] javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal
+  [10] javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal
+  [11] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertUp
+  [12] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertUp
+  [13] org.spec.jbb.core.comm.transport.TransportPipeline.convertUp
+  [14] org.spec.jbb.core.comm.Interconnect$Downlink.acceptMessage
+  [15] org.spec.jbb.core.comm.Interconnect$Downlink.accept
+  [16] org.spec.jbb.core.comm.Interconnect.forward
+  [17] org.spec.jbb.core.comm.Interconnect.access$700
+  [18] org.spec.jbb.core.comm.Interconnect$UplinkImpl.packetSend
+  [19] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [20] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [21] org.spec.jbb.core.tx.TransactionContext.sendMessage
+  [22] org.spec.jbb.sm.tx.InventoryReplenishOperation.execute
+  [23] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [24] org.spec.jbb.sm.SM.execute
+  [25] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [26] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [27] java.util.concurrent.ForkJoinTask.doExec
+  [28] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [29] java.util.concurrent.ForkJoinPool.runWorker
+  [30] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.RegularEnumSet$EnumSetIterator.next
+  [ 1] java.util.AbstractCollection.toArray
+  [ 2] java.util.ArrayList.<init>
+  [ 3] org.spec.jbb.core.collections.CollectionUtils.elementsAsList
+  [ 4] org.spec.jbb.hq.tx.AssociativityOfCategoryTransaction.execute
+  [ 5] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 6] org.spec.jbb.hq.HQ.execute
+  [ 7] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 9] java.util.concurrent.ForkJoinTask.doExec
+  [10] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [11] java.util.concurrent.ForkJoinPool.runWorker
+  [12] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.TimSort.mergeLo
+  [ 1] java.util.TimSort.mergeAt
+  [ 2] java.util.TimSort.mergeCollapse
+  [ 3] java.util.TimSort.sort
+  [ 4] java.util.Arrays.sort
+  [ 5] java.util.ArrayList.sortRange
+  [ 6] java.util.ArrayList.sort
+  [ 7] java.util.Collections.sort
+  [ 8] org.spec.jbb.core.collections.CollectionUtils.elementsAsList
+  [ 9] org.spec.jbb.hq.tx.SupermarketAudit.analyze
+  [10] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [11] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [12] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [13] org.spec.jbb.hq.HQ.execute
+  [14] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [15] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [16] java.util.concurrent.ForkJoinTask.doExec
+  [17] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [18] java.util.concurrent.ForkJoinPool.runWorker
+  [19] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 1 sample
+  [ 0] org.spec.jbb.sm.ReceiptBuilder.build
+  [ 1] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.doCheckout
+  [ 2] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 3] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 4] org.spec.jbb.sm.SM.execute
+  [ 5] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 6] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 7] java.util.concurrent.ForkJoinTask.doExec
+  [ 8] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [ 9] java.util.concurrent.ForkJoinPool.runWorker
+  [10] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.HashMap.getNode
+  [ 1] java.util.HashMap.containsKey
+  [ 2] java.util.HashSet.contains
+  [ 3] org.spec.jbb.hq.tx.AssociativityOfProductTransaction.execute
+  [ 4] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 5] org.spec.jbb.hq.HQ.execute
+  [ 6] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 7] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 8] java.util.concurrent.ForkJoinTask.doExec
+  [ 9] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [10] java.util.concurrent.ForkJoinPool.runWorker
+  [11] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.HashMap.resize
+  [ 1] java.util.HashMap.putVal
+  [ 2] java.util.HashMap.put
+  [ 3] org.spec.jbb.core.collections.HashMultiSet.update
+  [ 4] org.spec.jbb.core.collections.AbstractMultiSet.add
+  [ 5] org.spec.jbb.hq.tx.SupermarketAudit.summarizeReceipt
+  [ 6] org.spec.jbb.hq.tx.SupermarketAudit.collect
+  [ 7] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [ 8] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [ 9] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [10] org.spec.jbb.hq.HQ.execute
+  [11] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [12] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [13] java.util.concurrent.ForkJoinTask.doExec
+  [14] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [15] java.util.concurrent.ForkJoinPool.runWorker
+  [16] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.HashMap.getNode
+  [ 1] java.util.HashMap.containsKey
+  [ 2] java.util.HashSet.contains
+  [ 3] java.util.Collections$UnmodifiableCollection.contains
+  [ 4] org.spec.jbb.hq.tx.AssociativityOfCategoryTransaction.execute
+  [ 5] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 6] org.spec.jbb.hq.HQ.execute
+  [ 7] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 9] java.util.concurrent.ForkJoinTask.doExec
+  [10] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [11] java.util.concurrent.ForkJoinPool.runWorker
+  [12] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.HashMap.putVal
+  [ 1] java.util.HashMap.put
+  [ 2] org.spec.jbb.core.collections.HashMultiSet.update
+  [ 3] org.spec.jbb.core.collections.AbstractMultiSet.add
+  [ 4] org.spec.jbb.sm.ShoppingCart.add
+  [ 5] org.spec.jbb.sm.ShoppingCart.add
+  [ 6] org.spec.jbb.sm.tx.InStorePurchaseTransaction.doPurchase
+  [ 7] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 8] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 9] org.spec.jbb.sm.SM.execute
+  [10] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [11] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [12] java.util.concurrent.ForkJoinTask.doExec
+  [13] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [14] java.util.concurrent.ForkJoinPool.runWorker
+  [15] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 1 sample
+  [ 0] java.util.concurrent.locks.AbstractQueuedLongSynchronizer.releaseShared
+  [ 1] java.util.concurrent.locks.ReentrantReadWriteLock$ReadLock.unlock
+  [ 2] org.spec.jbb.core.collections.ConcurrentMultiMap$Entry.get
+  [ 3] org.spec.jbb.core.collections.ConcurrentMultiMap.get
+  [ 4] org.spec.jbb.core.collections.ConcurrentMultiMap.get
+  [ 5] org.spec.jbb.sm.advertisement.Advertisements.getAdvertisements
+  [ 6] org.spec.jbb.sm.tx.InStorePurchaseTransaction.doPurchase
+  [ 7] org.spec.jbb.sm.tx.InstallmentPurchaseTransaction.doPurchase
+  [ 8] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 9] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [10] org.spec.jbb.sm.SM.execute
+  [11] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [12] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [13] java.util.concurrent.ForkJoinTask.doExec
+  [14] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [15] java.util.concurrent.ForkJoinPool.runWorker
+  [16] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 2 samples
+  [ 0] java.util.concurrent.locks.LockSupport.unpark
+  [ 1] java.util.concurrent.ForkJoinTask.signalWaiters
+  [ 2] java.util.concurrent.ForkJoinTask.setDone
+  [ 3] java.util.concurrent.ForkJoinTask.complete
+  [ 4] org.spec.jbb.core.threadpools.ForkJoinBatchTask.upwardJoin
+  [ 5] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 6] java.util.concurrent.ForkJoinTask.doExec
+  [ 7] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [ 8] java.util.concurrent.ForkJoinPool.runWorker
+  [ 9] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 20000000 ns (0.29%), 1 sample
+  [ 0] java.lang.ThreadLocal$ThreadLocalMap.expungeStaleEntry
+  [ 1] java.lang.ThreadLocal$ThreadLocalMap.remove
+  [ 2] java.lang.ThreadLocal.remove
+  [ 3] java.lang.ThreadLocal.remove
+  [ 4] com.sun.xml.bind.v2.runtime.Coordinator.popCoordinator
+  [ 5] com.sun.xml.bind.v2.runtime.XMLSerializer.close
+  [ 6] com.sun.xml.bind.v2.runtime.MarshallerImpl.write
+  [ 7] com.sun.xml.bind.v2.runtime.MarshallerImpl.marshal
+  [ 8] javax.xml.bind.helpers.AbstractMarshallerImpl.marshal
+  [ 9] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertDown
+  [10] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertDown
+  [11] org.spec.jbb.core.comm.transport.TransportPipeline.convertDown
+  [12] org.spec.jbb.core.comm.Interconnect$UplinkImpl.marshalMesages
+  [13] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [14] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [15] org.spec.jbb.core.tx.TransactionContext.sendMessage
+  [16] org.spec.jbb.sp.tx.SupplyProductOperation.execute
+  [17] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [18] org.spec.jbb.sp.SP.execute
+  [19] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [20] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [21] java.util.concurrent.ForkJoinTask.doExec
+  [22] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [23] java.util.concurrent.ForkJoinPool.runWorker
+  [24] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 10000000 ns (0.14%), 1 sample
+  [ 0] java.util.HashMap.putVal
+  [ 1] java.util.HashMap.put
+  [ 2] java.util.HashSet.add
+  [ 3] org.spec.jbb.sm.ReceiptBuilder.build
+  [ 4] org.spec.jbb.sm.tx.InStorePurchaseTransaction.doCheckout
+  [ 5] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 6] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 7] org.spec.jbb.sm.SM.execute
+  [ 8] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 9] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [10] java.util.concurrent.ForkJoinTask.doExec
+  [11] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [12] java.util.concurrent.ForkJoinPool.runWorker
+  [13] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 10000000 ns (0.14%), 1 sample
+  [ 0] java.lang.ThreadLocal$ThreadLocalMap.cleanSomeSlots
+  [ 1] java.lang.ThreadLocal$ThreadLocalMap.set
+  [ 2] java.lang.ThreadLocal.setInitialValue
+  [ 3] java.lang.ThreadLocal.get
+  [ 4] java.lang.ThreadLocal.get
+  [ 5] com.sun.xml.bind.v2.runtime.Coordinator.pushCoordinator
+  [ 6] com.sun.xml.bind.v2.runtime.XMLSerializer.startDocument
+  [ 7] com.sun.xml.bind.v2.runtime.MarshallerImpl.prewrite
+  [ 8] com.sun.xml.bind.v2.runtime.MarshallerImpl.write
+  [ 9] com.sun.xml.bind.v2.runtime.MarshallerImpl.marshal
+  [10] javax.xml.bind.helpers.AbstractMarshallerImpl.marshal
+  [11] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertDown
+  [12] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertDown
+  [13] org.spec.jbb.core.comm.transport.TransportPipeline.convertDown
+  [14] org.spec.jbb.core.comm.Interconnect$UplinkImpl.marshalMesages
+  [15] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [16] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [17] org.spec.jbb.core.tx.TransactionContext.sendMessage
+  [18] org.spec.jbb.sp.tx.SupplyProductOperation.execute
+  [19] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [20] org.spec.jbb.sp.SP.execute
+  [21] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [22] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [23] java.util.concurrent.ForkJoinTask.doExec
+  [24] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [25] java.util.concurrent.ForkJoinPool.runWorker
+  [26] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 10000000 ns (0.14%), 1 sample
+  [ 0] com.sun.xml.bind.v2.runtime.output.NamespaceContextImpl.declareNsUri
+  [ 1] com.sun.xml.bind.v2.runtime.output.NamespaceContextImpl.declareNamespace
+  [ 2] com.sun.xml.bind.v2.runtime.XMLSerializer.childAsXsiType
+  [ 3] com.sun.xml.bind.v2.runtime.property.ArrayElementNodeProperty.serializeItem
+  [ 4] com.sun.xml.bind.v2.runtime.property.ArrayElementProperty.serializeListBody
+  [ 5] com.sun.xml.bind.v2.runtime.property.ArrayERProperty.serializeBody
+  [ 6] com.sun.xml.bind.v2.runtime.ClassBeanInfoImpl.serializeBody
+  [ 7] com.sun.xml.bind.v2.runtime.XMLSerializer.childAsSoleContent
+  [ 8] com.sun.xml.bind.v2.runtime.ClassBeanInfoImpl.serializeRoot
+  [ 9] com.sun.xml.bind.v2.runtime.XMLSerializer.childAsRoot
+  [10] com.sun.xml.bind.v2.runtime.MarshallerImpl.write
+  [11] com.sun.xml.bind.v2.runtime.MarshallerImpl.marshal
+  [12] javax.xml.bind.helpers.AbstractMarshallerImpl.marshal
+  [13] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertDown
+  [14] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertDown
+  [15] org.spec.jbb.core.comm.transport.TransportPipeline.convertDown
+  [16] org.spec.jbb.core.comm.Interconnect$UplinkImpl.marshalMesages
+  [17] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [18] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [19] org.spec.jbb.core.tx.TransactionContext.sendMessage
+  [20] org.spec.jbb.sp.tx.SupplyProductOperation.execute
+  [21] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [22] org.spec.jbb.sp.SP.execute
+  [23] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [24] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [25] java.util.concurrent.ForkJoinTask.doExec
+  [26] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [27] java.util.concurrent.ForkJoinPool.runWorker
+  [28] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 10000000 ns (0.14%), 1 sample
+  [ 0] java.util.HashMap$HashIterator.<init>
+  [ 1] java.util.HashMap$KeyIterator.<init>
+  [ 2] java.util.HashMap$KeySet.iterator
+  [ 3] java.util.HashSet.iterator
+  [ 4] org.spec.jbb.hq.tx.AssociativityOfCategoryTransaction.execute
+  [ 5] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 6] org.spec.jbb.hq.HQ.execute
+  [ 7] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 8] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [ 9] java.util.concurrent.ForkJoinTask.doExec
+  [10] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [11] java.util.concurrent.ForkJoinPool.runWorker
+  [12] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 10000000 ns (0.14%), 1 sample
+  [ 0] JVM_InternString
+  [ 1] java.lang.String.intern
+  [ 2] java.io.ObjectStreamField.<init>
+  [ 3] java.io.ObjectStreamClass.readNonProxy
+  [ 4] java.io.ObjectInputStream.readClassDescriptor
+  [ 5] java.io.ObjectInputStream.readNonProxyDesc
+  [ 6] java.io.ObjectInputStream.readClassDesc
+  [ 7] java.io.ObjectInputStream.readOrdinaryObject
+  [ 8] java.io.ObjectInputStream.readObject0
+  [ 9] java.io.ObjectInputStream$FieldValues.<init>
+  [10] java.io.ObjectInputStream.readSerialData
+  [11] java.io.ObjectInputStream.readOrdinaryObject
+  [12] java.io.ObjectInputStream.readObject0
+  [13] java.io.ObjectInputStream$FieldValues.<init>
+  [14] java.io.ObjectInputStream.readSerialData
+  [15] java.io.ObjectInputStream.readOrdinaryObject
+  [16] java.io.ObjectInputStream.readObject0
+  [17] java.io.ObjectInputStream.readObject
+  [18] java.io.ObjectInputStream.readObject
+  [19] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [20] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [21] org.spec.jbb.core.comm.transport.TransportPipeline.convertUp
+  [22] org.spec.jbb.core.comm.Interconnect$Downlink.acceptRequest
+  [23] org.spec.jbb.core.comm.Interconnect$Downlink.accept
+  [24] org.spec.jbb.core.comm.Interconnect.forward
+  [25] org.spec.jbb.core.comm.Interconnect.access$700
+  [26] org.spec.jbb.core.comm.Interconnect$UplinkImpl.packetSend
+  [27] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [28] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [29] org.spec.jbb.core.tx.TransactionContext.sendRequest
+  [30] org.spec.jbb.sm.tx.InStorePurchaseTransaction.doCheckout
+  [31] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [32] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [33] org.spec.jbb.sm.SM.execute
+  [34] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [35] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [36] java.util.concurrent.ForkJoinTask.doExec
+  [37] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [38] java.util.concurrent.ForkJoinPool.runWorker
+  [39] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 10000000 ns (0.14%), 1 sample
+  [ 0] vframeStreamCommon::fill_from_frame
+  [ 1] vframeStreamCommon::next
+  [ 2] JVM_LatestUserDefinedLoader
+  [ 3] jdk.internal.misc.VM.latestUserDefinedLoader0
+  [ 4] jdk.internal.misc.VM.latestUserDefinedLoader
+  [ 5] java.io.ObjectInputStream.latestUserDefinedLoader
+  [ 6] java.io.ObjectInputStream.resolveClass
+  [ 7] java.io.ObjectInputStream.readNonProxyDesc
+  [ 8] java.io.ObjectInputStream.readClassDesc
+  [ 9] java.io.ObjectInputStream.readOrdinaryObject
+  [10] java.io.ObjectInputStream.readObject0
+  [11] java.io.ObjectInputStream.readObject
+  [12] java.io.ObjectInputStream.readObject
+  [13] java.util.ArrayList.readObject
+  [14] java.lang.invoke.LambdaForm$DMH.0x00003ff80107d000.invokeSpecial
+  [15] java.lang.invoke.LambdaForm$MH.0x00003ff8011b4000.invoke
+  [16] java.lang.invoke.Invokers$Holder.invokeExact_MT
+  [17] jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl
+  [18] jdk.internal.reflect.DirectMethodHandleAccessor.invoke
+  [19] java.lang.reflect.Method.invoke
+  [20] java.io.ObjectStreamClass.invokeReadObject
+  [21] java.io.ObjectInputStream.readSerialData
+  [22] java.io.ObjectInputStream.readOrdinaryObject
+  [23] java.io.ObjectInputStream.readObject0
+  [24] java.io.ObjectInputStream$FieldValues.<init>
+  [25] java.io.ObjectInputStream.readSerialData
+  [26] java.io.ObjectInputStream.readOrdinaryObject
+  [27] java.io.ObjectInputStream.readObject0
+  [28] java.io.ObjectInputStream.readObject
+  [29] java.io.ObjectInputStream.readObject
+  [30] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [31] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [32] org.spec.jbb.core.comm.transport.TransportPipeline.convertUp
+  [33] org.spec.jbb.core.comm.Interconnect$UplinkImpl.unmarshalResponse
+  [34] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [35] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [36] org.spec.jbb.core.tx.TransactionContext.sendRequest
+  [37] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.findCustomerZipcode
+  [38] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.doCheckout
+  [39] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [40] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [41] org.spec.jbb.sm.SM.execute
+  [42] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [43] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [44] java.util.concurrent.ForkJoinTask.doExec
+  [45] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [46] java.util.concurrent.ForkJoinPool.runWorker
+  [47] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 10000000 ns (0.14%), 1 sample
+  [ 0] java.io.ByteArrayInputStream.read
+  [ 1] java.io.ObjectInputStream$PeekInputStream.read
+  [ 2] java.io.ObjectInputStream$PeekInputStream.readFully
+  [ 3] java.io.ObjectInputStream$BlockDataInputStream.readUTFBody
+  [ 4] java.io.ObjectInputStream$BlockDataInputStream.readUTF
+  [ 5] java.io.ObjectInputStream.readUTF
+  [ 6] java.io.ObjectStreamClass.readNonProxy
+  [ 7] java.io.ObjectInputStream.readClassDescriptor
+  [ 8] java.io.ObjectInputStream.readNonProxyDesc
+  [ 9] java.io.ObjectInputStream.readClassDesc
+  [10] java.io.ObjectInputStream.readOrdinaryObject
+  [11] java.io.ObjectInputStream.readObject0
+  [12] java.io.ObjectInputStream$FieldValues.<init>
+  [13] java.io.ObjectInputStream.readSerialData
+  [14] java.io.ObjectInputStream.readOrdinaryObject
+  [15] java.io.ObjectInputStream.readObject0
+  [16] java.io.ObjectInputStream$FieldValues.<init>
+  [17] java.io.ObjectInputStream.readSerialData
+  [18] java.io.ObjectInputStream.readOrdinaryObject
+  [19] java.io.ObjectInputStream.readObject0
+  [20] java.io.ObjectInputStream$FieldValues.<init>
+  [21] java.io.ObjectInputStream.readSerialData
+  [22] java.io.ObjectInputStream.readOrdinaryObject
+  [23] java.io.ObjectInputStream.readObject0
+  [24] java.io.ObjectInputStream.readObject
+  [25] java.io.ObjectInputStream.readObject
+  [26] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [27] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [28] org.spec.jbb.core.comm.transport.TransportPipeline.convertUp
+  [29] org.spec.jbb.core.comm.Interconnect$Downlink.acceptRequest
+  [30] org.spec.jbb.core.comm.Interconnect$Downlink.accept
+  [31] org.spec.jbb.core.comm.Interconnect.forward
+  [32] org.spec.jbb.core.comm.Interconnect.access$700
+  [33] org.spec.jbb.core.comm.Interconnect$UplinkImpl.packetSend
+  [34] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [35] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [36] org.spec.jbb.core.tx.TransactionContext.sendRequest
+  [37] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.doCheckout
+  [38] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [39] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [40] org.spec.jbb.sm.SM.execute
+  [41] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [42] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [43] java.util.concurrent.ForkJoinTask.doExec
+  [44] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [45] java.util.concurrent.ForkJoinPool.runWorker
+  [46] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 10000000 ns (0.14%), 1 sample
+  [ 0] Dictionary::find_class
+  [ 1] SystemDictionary::resolve_instance_class_or_null
+  [ 2] SystemDictionary::resolve_or_fail
+  [ 3] find_class_from_class_loader
+  [ 4] JVM_FindClassFromLoader
+  [ 5] Java_java_lang_Class_forName0
+  [ 6] java.lang.Class.forName0
+  [ 7] java.lang.Class.forName
+  [ 8] java.io.ObjectInputStream.resolveClass
+  [ 9] java.io.ObjectInputStream.readNonProxyDesc
+  [10] java.io.ObjectInputStream.readClassDesc
+  [11] java.io.ObjectInputStream.readNonProxyDesc
+  [12] java.io.ObjectInputStream.readClassDesc
+  [13] java.io.ObjectInputStream.readOrdinaryObject
+  [14] java.io.ObjectInputStream.readObject0
+  [15] java.io.ObjectInputStream.readObject
+  [16] java.io.ObjectInputStream.readObject
+  [17] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [18] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [19] org.spec.jbb.core.comm.transport.TransportPipeline.convertUp
+  [20] org.spec.jbb.core.comm.Interconnect$Downlink.acceptRequest
+  [21] org.spec.jbb.core.comm.Interconnect$Downlink.accept
+  [22] org.spec.jbb.core.comm.Interconnect.forward
+  [23] org.spec.jbb.core.comm.Interconnect.access$700
+  [24] org.spec.jbb.core.comm.Interconnect$UplinkImpl.packetSend
+  [25] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [26] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [27] org.spec.jbb.core.tx.TransactionContext.sendRequest
+  [28] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.findCustomerZipcode
+  [29] org.spec.jbb.sm.tx.OnlinePurchaseTransaction.doCheckout
+  [30] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [31] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [32] org.spec.jbb.sm.SM.execute
+  [33] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [34] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [35] java.util.concurrent.ForkJoinTask.doExec
+  [36] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [37] java.util.concurrent.ForkJoinPool.runWorker
+  [38] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 10000000 ns (0.14%), 1 sample
+  [ 0] java.io.ObjectOutputStream$BlockDataOutputStream.writeBytes
+  [ 1] java.io.ObjectOutputStream$BlockDataOutputStream.writeUTFInternal
+  [ 2] java.io.ObjectOutputStream.writeUTF
+  [ 3] java.io.ObjectStreamClass.writeNonProxy
+  [ 4] java.io.ObjectOutputStream.writeClassDescriptor
+  [ 5] java.io.ObjectOutputStream.writeNonProxyDesc
+  [ 6] java.io.ObjectOutputStream.writeClassDesc
+  [ 7] java.io.ObjectOutputStream.writeNonProxyDesc
+  [ 8] java.io.ObjectOutputStream.writeClassDesc
+  [ 9] java.io.ObjectOutputStream.writeNonProxyDesc
+  [10] java.io.ObjectOutputStream.writeClassDesc
+  [11] java.io.ObjectOutputStream.writeOrdinaryObject
+  [12] java.io.ObjectOutputStream.writeObject0
+  [13] java.io.ObjectOutputStream.defaultWriteFields
+  [14] java.io.ObjectOutputStream.writeSerialData
+  [15] java.io.ObjectOutputStream.writeOrdinaryObject
+  [16] java.io.ObjectOutputStream.writeObject0
+  [17] java.io.ObjectOutputStream.writeArray
+  [18] java.io.ObjectOutputStream.writeObject0
+  [19] java.io.ObjectOutputStream$PutFieldImpl.writeFields
+  [20] java.io.ObjectOutputStream.writeFields
+  [21] java.util.concurrent.ConcurrentHashMap.writeObject
+  [22] java.lang.invoke.LambdaForm$DMH.0x00003ff80107d000.invokeSpecial
+  [23] java.lang.invoke.LambdaForm$MH.0x00003ff8011b4400.invoke
+  [24] java.lang.invoke.Invokers$Holder.invokeExact_MT
+  [25] jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl
+  [26] jdk.internal.reflect.DirectMethodHandleAccessor.invoke
+  [27] java.lang.reflect.Method.invoke
+  [28] java.io.ObjectStreamClass.invokeWriteObject
+  [29] java.io.ObjectOutputStream.writeSerialData
+  [30] java.io.ObjectOutputStream.writeOrdinaryObject
+  [31] java.io.ObjectOutputStream.writeObject0
+  [32] java.io.ObjectOutputStream.defaultWriteFields
+  [33] java.io.ObjectOutputStream.defaultWriteObject
+  [34] org.spec.jbb.hq.entity.CustomerProfile.writeObject
+  [35] java.lang.invoke.LambdaForm$DMH.0x00003ff80107d000.invokeSpecial
+  [36] java.lang.invoke.LambdaForm$MH.0x00003ff8011b5000.invoke
+  [37] java.lang.invoke.Invokers$Holder.invokeExact_MT
+  [38] jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl
+  [39] jdk.internal.reflect.DirectMethodHandleAccessor.invoke
+  [40] java.lang.reflect.Method.invoke
+  [41] java.io.ObjectStreamClass.invokeWriteObject
+  [42] java.io.ObjectOutputStream.writeSerialData
+  [43] java.io.ObjectOutputStream.writeOrdinaryObject
+  [44] java.io.ObjectOutputStream.writeObject0
+  [45] java.io.ObjectOutputStream.defaultWriteFields
+  [46] java.io.ObjectOutputStream.writeSerialData
+  [47] java.io.ObjectOutputStream.writeOrdinaryObject
+  [48] java.io.ObjectOutputStream.writeObject0
+  [49] java.io.ObjectOutputStream.writeObject
+  [50] java.util.ArrayList.writeObject
+  [51] java.lang.invoke.LambdaForm$DMH.0x00003ff80107d000.invokeSpecial
+  [52] java.lang.invoke.LambdaForm$MH.0x00003ff8011b3400.invoke
+  [53] java.lang.invoke.Invokers$Holder.invokeExact_MT
+  [54] jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl
+  [55] jdk.internal.reflect.DirectMethodHandleAccessor.invoke
+  [56] java.lang.reflect.Method.invoke
+  [57] java.io.ObjectStreamClass.invokeWriteObject
+  [58] java.io.ObjectOutputStream.writeSerialData
+  [59] java.io.ObjectOutputStream.writeOrdinaryObject
+  [60] java.io.ObjectOutputStream.writeObject0
+  [61] java.io.ObjectOutputStream.defaultWriteFields
+  [62] java.io.ObjectOutputStream.writeSerialData
+  [63] java.io.ObjectOutputStream.writeOrdinaryObject
+  [64] java.io.ObjectOutputStream.writeObject0
+  [65] java.io.ObjectOutputStream.writeObject
+  [66] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertDown
+  [67] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertDown
+  [68] org.spec.jbb.core.comm.transport.TransportPipeline.convertDown
+  [69] org.spec.jbb.core.comm.Interconnect$Downlink.acceptRequest
+  [70] org.spec.jbb.core.comm.Interconnect$Downlink.accept
+  [71] org.spec.jbb.core.comm.Interconnect.forward
+  [72] org.spec.jbb.core.comm.Interconnect.access$700
+  [73] org.spec.jbb.core.comm.Interconnect$UplinkImpl.packetSend
+  [74] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [75] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [76] org.spec.jbb.core.tx.TransactionContext.sendRequest
+  [77] org.spec.jbb.sm.SM$1.read
+  [78] org.spec.jbb.sm.SM$1.read
+  [79] org.spec.jbb.core.cache.BoundedWriteBackCache.get
+  [80] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.getCustomerProfile
+  [81] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [82] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [83] org.spec.jbb.sm.SM.execute
+  [84] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [85] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [86] java.util.concurrent.ForkJoinTask.doExec
+  [87] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [88] java.util.concurrent.ForkJoinPool.runWorker
+  [89] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 10000000 ns (0.14%), 1 sample
+  [ 0] java.lang.Long.equals
+  [ 1] java.util.HashMap.getNode
+  [ 2] java.util.HashMap.get
+  [ 3] org.spec.jbb.core.collections.HashMultiSet.update
+  [ 4] org.spec.jbb.core.collections.AbstractMultiSet.add
+  [ 5] org.spec.jbb.hq.tx.SupermarketAudit.summarizeReceipt
+  [ 6] org.spec.jbb.hq.tx.SupermarketAudit.collect
+  [ 7] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [ 8] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [ 9] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [10] org.spec.jbb.hq.HQ.execute
+  [11] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [12] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [13] java.util.concurrent.ForkJoinTask.doExec
+  [14] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [15] java.util.concurrent.ForkJoinPool.runWorker
+  [16] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 10000000 ns (0.14%), 1 sample
+  [ 0] java.util.TimSort.gallopRight
+  [ 1] java.util.TimSort.mergeAt
+  [ 2] java.util.TimSort.mergeCollapse
+  [ 3] java.util.TimSort.sort
+  [ 4] java.util.Arrays.sort
+  [ 5] java.util.ArrayList.sortRange
+  [ 6] java.util.ArrayList.sort
+  [ 7] java.util.Collections.sort
+  [ 8] org.spec.jbb.core.collections.CollectionUtils.elementsAsList
+  [ 9] org.spec.jbb.hq.tx.SupermarketAudit.analyze
+  [10] org.spec.jbb.hq.tx.SupermarketAudit.generate
+  [11] org.spec.jbb.hq.tx.BusinessReportTransaction.execute
+  [12] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [13] org.spec.jbb.hq.HQ.execute
+  [14] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [15] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [16] java.util.concurrent.ForkJoinTask.doExec
+  [17] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [18] java.util.concurrent.ForkJoinPool.runWorker
+  [19] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 10000000 ns (0.14%), 1 sample
+  [ 0] org.spec.jbb.core.comm.Interconnect$Downlink.acceptMessage
+  [ 1] org.spec.jbb.core.comm.Interconnect$Downlink.accept
+  [ 2] org.spec.jbb.core.comm.Interconnect.forward
+  [ 3] org.spec.jbb.core.comm.Interconnect.access$700
+  [ 4] org.spec.jbb.core.comm.Interconnect$UplinkImpl.packetSend
+  [ 5] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [ 6] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [ 7] org.spec.jbb.core.tx.TransactionContext.sendMessage
+  [ 8] org.spec.jbb.sp.tx.SupplyProductOperation.execute
+  [ 9] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [10] org.spec.jbb.sp.SP.execute
+  [11] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [12] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [13] java.util.concurrent.ForkJoinTask.doExec
+  [14] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [15] java.util.concurrent.ForkJoinPool.runWorker
+  [16] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 10000000 ns (0.14%), 1 sample
+  [ 0] java.util.concurrent.ConcurrentHashMap.get
+  [ 1] org.spec.jbb.core.collections.ConcurrentMultiMap.get
+  [ 2] org.spec.jbb.core.collections.ConcurrentMultiMap.get
+  [ 3] org.spec.jbb.sm.advertisement.Advertisements.getAdvertisements
+  [ 4] org.spec.jbb.sm.tx.InStorePurchaseTransaction.doPurchase
+  [ 5] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [ 6] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [ 7] org.spec.jbb.sm.SM.execute
+  [ 8] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [ 9] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [10] java.util.concurrent.ForkJoinTask.doExec
+  [11] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [12] java.util.concurrent.ForkJoinPool.runWorker
+  [13] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 10000000 ns (0.14%), 1 sample
+  [ 0] java.util.HashMap$HashIterator.<init>
+  [ 1] java.util.HashMap$KeyIterator.<init>
+  [ 2] java.util.HashMap$KeySet.iterator
+  [ 3] java.util.HashSet.iterator
+  [ 4] java.util.AbstractSet.removeAll
+  [ 5] com.sun.xml.bind.v2.runtime.XMLSerializer.reconcileID
+  [ 6] com.sun.xml.bind.v2.runtime.MarshallerImpl.postwrite
+  [ 7] com.sun.xml.bind.v2.runtime.MarshallerImpl.write
+  [ 8] com.sun.xml.bind.v2.runtime.MarshallerImpl.marshal
+  [ 9] javax.xml.bind.helpers.AbstractMarshallerImpl.marshal
+  [10] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertDown
+  [11] org.spec.jbb.core.comm.transport.encapsulation.PooledJAXBEncapsulationLayer.convertDown
+  [12] org.spec.jbb.core.comm.transport.TransportPipeline.convertDown
+  [13] org.spec.jbb.core.comm.Interconnect$UplinkImpl.marshalMesages
+  [14] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [15] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendMessage
+  [16] org.spec.jbb.core.tx.TransactionContext.sendMessage
+  [17] org.spec.jbb.sp.tx.SupplyProductOperation.execute
+  [18] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [19] org.spec.jbb.sp.SP.execute
+  [20] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [21] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [22] java.util.concurrent.ForkJoinTask.doExec
+  [23] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [24] java.util.concurrent.ForkJoinPool.runWorker
+  [25] java.util.concurrent.ForkJoinWorkerThread.run
+
+--- 10000000 ns (0.14%), 1 sample
+  [ 0] SymbolTable::do_lookup
+  [ 1] SymbolTable::new_symbol
+  [ 2] JVM_FindClassFromLoader
+  [ 3] Java_java_lang_Class_forName0
+  [ 4] java.lang.Class.forName0
+  [ 5] java.lang.Class.forName
+  [ 6] java.io.ObjectInputStream.resolveClass
+  [ 7] java.io.ObjectInputStream.readNonProxyDesc
+  [ 8] java.io.ObjectInputStream.readClassDesc
+  [ 9] java.io.ObjectInputStream.readOrdinaryObject
+  [10] java.io.ObjectInputStream.readObject0
+  [11] java.io.ObjectInputStream$FieldValues.<init>
+  [12] java.io.ObjectInputStream.defaultReadObject
+  [13] org.spec.jbb.hq.entity.CustomerProfile.readObject
+  [14] java.lang.invoke.LambdaForm$DMH.0x00003ff80107d000.invokeSpecial
+  [15] java.lang.invoke.LambdaForm$MH.0x00003ff8011b5c00.invoke
+  [16] java.lang.invoke.Invokers$Holder.invokeExact_MT
+  [17] jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl
+  [18] jdk.internal.reflect.DirectMethodHandleAccessor.invoke
+  [19] java.lang.reflect.Method.invoke
+  [20] java.io.ObjectStreamClass.invokeReadObject
+  [21] java.io.ObjectInputStream.readSerialData
+  [22] java.io.ObjectInputStream.readOrdinaryObject
+  [23] java.io.ObjectInputStream.readObject0
+  [24] java.io.ObjectInputStream$FieldValues.<init>
+  [25] java.io.ObjectInputStream.readSerialData
+  [26] java.io.ObjectInputStream.readOrdinaryObject
+  [27] java.io.ObjectInputStream.readObject0
+  [28] java.io.ObjectInputStream.readObject
+  [29] java.io.ObjectInputStream.readObject
+  [30] java.util.ArrayList.readObject
+  [31] java.lang.invoke.LambdaForm$DMH.0x00003ff80107d000.invokeSpecial
+  [32] java.lang.invoke.LambdaForm$MH.0x00003ff8011b4000.invoke
+  [33] java.lang.invoke.Invokers$Holder.invokeExact_MT
+  [34] jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl
+  [35] jdk.internal.reflect.DirectMethodHandleAccessor.invoke
+  [36] java.lang.reflect.Method.invoke
+  [37] java.io.ObjectStreamClass.invokeReadObject
+  [38] java.io.ObjectInputStream.readSerialData
+  [39] java.io.ObjectInputStream.readOrdinaryObject
+  [40] java.io.ObjectInputStream.readObject0
+  [41] java.io.ObjectInputStream$FieldValues.<init>
+  [42] java.io.ObjectInputStream.readSerialData
+  [43] java.io.ObjectInputStream.readOrdinaryObject
+  [44] java.io.ObjectInputStream.readObject0
+  [45] java.io.ObjectInputStream.readObject
+  [46] java.io.ObjectInputStream.readObject
+  [47] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [48] org.spec.jbb.core.comm.transport.encapsulation.JavaSerializationEncapsulationLayer.convertUp
+  [49] org.spec.jbb.core.comm.transport.TransportPipeline.convertUp
+  [50] org.spec.jbb.core.comm.Interconnect$UplinkImpl.unmarshalResponse
+  [51] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [52] org.spec.jbb.core.comm.Interconnect$UplinkImpl.sendRequest
+  [53] org.spec.jbb.core.tx.TransactionContext.sendRequest
+  [54] org.spec.jbb.sm.SM$1.read
+  [55] org.spec.jbb.sm.SM$1.read
+  [56] org.spec.jbb.core.cache.BoundedWriteBackCache.get
+  [57] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.getCustomerProfile
+  [58] org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+  [59] org.spec.jbb.core.tx.SimpleTransactionExecutor.execute
+  [60] org.spec.jbb.sm.SM.execute
+  [61] org.spec.jbb.core.threadpools.AbstractPool.processOne
+  [62] org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+  [63] java.util.concurrent.ForkJoinTask.doExec
+  [64] java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec
+  [65] java.util.concurrent.ForkJoinPool.runWorker
+  [66] java.util.concurrent.ForkJoinWorkerThread.run
+
+          ns  percent  samples  top
+  ----------  -------  -------  ---
+  1080000000   15.43%      106  java.util.concurrent.ConcurrentHashMap.get
+   910000000   13.00%       91  java.util.HashMap.getNode
+   650000000    9.29%       65  PSPromotionManager::drain_stacks
+   260000000    3.71%       26  java.lang.Long.equals
+   250000000    3.57%       24  java.util.HashMap.putVal
+   230000000    3.29%       22  java.util.Collections.indexedBinarySearch
+   210000000    3.00%       21  oopDesc* PSPromotionManager::copy_unmarked_to_survivor_space<false>
+   180000000    2.57%       18  java.util.TimSort.binarySort
+   150000000    2.14%       15  java.util.RegularEnumSet$EnumSetIterator.next
+   140000000    2.00%       14  void OopOopIterateBackwardsDispatch<PSPushContentsClosure>::Table::oop_oop_iterate_backwards<InstanceKlass, narrowOop>
+   140000000    2.00%       14  atomic_entry_points_stub (stub gen)
+   140000000    2.00%       14  pthread_cond_signal
+   130000000    1.86%       13  java.util.ArrayList.grow
+   130000000    1.86%       13  java.util.HashMap.resize
+   110000000    1.57%       11  /usr/lib/aarch64-linux-gnu/libc.so.6
+    80000000    1.14%        7  java.util.zip.ZipFile$ZipFileInflaterInputStream.fill
+    80000000    1.14%        8  JVM_LatestUserDefinedLoader
+    70000000    1.00%        7  org.spec.jbb.sm.tx.AbstractSMTransaction.resolveProduct
+    70000000    1.00%        5  com.sun.org.apache.xerces.internal.impl.XMLEntityManager.reset
+    60000000    0.86%        5  vframeStreamCommon::fill_from_frame
+    50000000    0.71%        5  java.io.ObjectStreamClass$FieldReflector.getPrimFieldValues
+    50000000    0.71%        5  java.util.TimSort.mergeLo
+    40000000    0.57%        4  java.util.TimSort.gallopRight
+    40000000    0.57%        4  java.io.ByteArrayInputStream.read
+    40000000    0.57%        4  vframeStreamCommon::next
+    40000000    0.57%        4  arrayof_oop_arraycopy_stub (stub gen)
+    40000000    0.57%        4  org.spec.jbb.sm.tx.AbstractPurchaseTransaction.execute
+    40000000    0.57%        4  java.util.HashMap$HashIterator.<init>
+    40000000    0.57%        4  SymbolTable::do_lookup
+    30000000    0.43%        3  cipherBlockChaining_encryptAESCrypt_stub (stub gen)
+    30000000    0.43%        3  java.io.ObjectOutputStream$BlockDataOutputStream.writeBytes
+    30000000    0.43%        3  java.io.ObjectOutputStream$HandleTable.lookup
+    30000000    0.43%        3  void OopOopIterateBackwardsDispatch<PSPushContentsClosure>::Table::oop_oop_iterate_backwards<ObjArrayKlass, narrowOop>
+    30000000    0.43%        3  itable stub
+    30000000    0.43%        2  java.util.concurrent.locks.AbstractQueuedLongSynchronizer.releaseShared
+    30000000    0.43%        3  Dictionary::find_class
+    30000000    0.43%        3  java.util.concurrent.ConcurrentLinkedDeque.skipDeletedPredecessors
+    30000000    0.43%        3  ThreadStateTransition::transition_from_native
+    30000000    0.43%        2  org.spec.jbb.sm.ReceiptBuilder.build
+    20000000    0.29%        1  java.lang.String.startsWith
+    20000000    0.29%        1  java.lang.ThreadLocal$ThreadLocalMap.expungeStaleEntry
+    20000000    0.29%        2  java.util.concurrent.ForkJoinPool.signalWork
+    20000000    0.29%        1  java.lang.ThreadLocal$ThreadLocalMap.getEntry
+    20000000    0.29%        2  java.util.concurrent.locks.LockSupport.unpark
+    20000000    0.29%        2  java.lang.invoke.Invokers$Holder.invokeExact_MT
+    20000000    0.29%        2  java.lang.invoke.MethodHandle.invokeBasic
+    20000000    0.29%        2  java.util.HashMap$HashIterator.nextNode
+    20000000    0.29%        2  java.util.concurrent.ConcurrentHashMap.addCount
+    20000000    0.29%        2  java.io.ObjectOutputStream.writeObject
+    20000000    0.29%        2  java.io.FileInputStream.read
+    20000000    0.29%        2  zero_blocks_stub (stub gen)
+    20000000    0.29%        2  verifyFixClassname
+    20000000    0.29%        1  com.sun.org.apache.xerces.internal.impl.XMLEntityScanner.scanQName
+    20000000    0.29%        2  org.spec.jbb.sm.tx.OnlinePurchaseTransaction.reserveInventory
+    20000000    0.29%        1  com.sun.org.apache.xerces.internal.impl.XMLEntityManager.setupCurrentEntity
+    10000000    0.14%        1  java.util.concurrent.ConcurrentLinkedDeque.first
+    10000000    0.14%        1  org.spec.jbb.hq.tx.AdjustSupermarketInventoryTransaction.<init>
+    10000000    0.14%        1  java.util.concurrent.ConcurrentHashMap.replaceNode
+    10000000    0.14%        1  org.spec.jbb.hq.tx.CustomerBuyingBehaviorTransaction.<init>
+    10000000    0.14%        1  java.util.concurrent.ConcurrentHashMap.putVal
+    10000000    0.14%        1  java.util.concurrent.ConcurrentHashMap.put
+    10000000    0.14%        1  org.spec.jbb.hq.tx.SupermarketAudit.summarizeReceipt
+    10000000    0.14%        1  java.util.TimSort.reverseRange
+    10000000    0.14%        1  org.spec.jbb.sm.coupon.AbstractCoupon.compareTo
+    10000000    0.14%        1  org.spec.jbb.sm.tx.AbstractSMTransaction.moveOut
+    10000000    0.14%        1  org.spec.jbb.sm.tx.InStorePurchaseTransaction.doPurchase
+    10000000    0.14%        1  org.spec.jbb.sm.tx.OnlinePurchaseTransaction.reserveInventoryRequest
+    10000000    0.14%        1  org.spec.jbb.sm.tx.request.ProductReplenishMessage.getTransaction
+    10000000    0.14%        1  org.spec.jbb.sm.tx.request.ProductReplenishMessage.isDurable
+    10000000    0.14%        1  org.spec.jbb.sm.tx.request.UnreserveInventoryRequest.getTransaction
+    10000000    0.14%        1  strlen@plt
+    10000000    0.14%        1  org.spec.jbb.core.comm.Interconnect.mergeHints
+    10000000    0.14%        1  jbyte_disjoint_arraycopy_stub (stub gen)
+    10000000    0.14%        1  jni_GetStringLength
+    10000000    0.14%        1  jni_GetStringUTFLength
+    10000000    0.14%        1  java_lang_String::hash_code
+    10000000    0.14%        1  java.math.BigDecimal.add
+    10000000    0.14%        1  org.spec.jbb.core.collections.UpdateHashMap.update
+    10000000    0.14%        1  org.spec.jbb.core.comm.Interconnect$Downlink.acceptMessage
+    10000000    0.14%        1  java.util.concurrent.locks.AbstractQueuedSynchronizer.signalNext
+    10000000    0.14%        1  java.util.concurrent.locks.AbstractQueuedSynchronizer.enqueue
+    10000000    0.14%        1  java_lang_Thread::get_thread_status
+    10000000    0.14%        1  org.spec.jbb.core.executor.AbstractBatchExecutor.handle
+    10000000    0.14%        1  org.spec.jbb.core.locks.DelegateLockManager.getLock
+    10000000    0.14%        1  java.util.concurrent.ConcurrentLinkedQueue.size
+    10000000    0.14%        1  org.spec.jbb.core.threadpools.ForkJoinBatchTask.exec
+    10000000    0.14%        1  java.util.concurrent.ConcurrentLinkedQueue.poll
+    10000000    0.14%        1  org.spec.jbb.hq.HQ.adjustSupermarketInventory
+    10000000    0.14%        1  org.spec.jbb.hq.entity.CustomerProfile.pollSpecificCoupon
+    10000000    0.14%        1  org.spec.jbb.hq.entity.Receipt.getReceiptLines
+    10000000    0.14%        1  java.util.concurrent.ConcurrentLinkedDeque.linkFirst
+    10000000    0.14%        1  SymbolTable::lookup_shared
+    10000000    0.14%        1  copy_oop_f_stub (stub gen)
+    10000000    0.14%        1  com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext.endElement
+    10000000    0.14%        1  com.sun.xml.bind.v2.runtime.property.PropertyImpl.isHiddenByOverride
+    10000000    0.14%        1  com.sun.xml.bind.v2.runtime.output.NamespaceContextImpl.declareNsUri
+    10000000    0.14%        1  com.sun.xml.bind.v2.runtime.ArrayBeanInfoImpl.serializeAttributes
+    10000000    0.14%        1  com.sun.org.apache.xerces.internal.xni.QName.setValues
+    10000000    0.14%        1  com.sun.org.apache.xerces.internal.impl.dtd.XMLDTDValidator.reset
+    10000000    0.14%        1  com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.scanAttribute
+    10000000    0.14%        1  com.sun.org.apache.xerces.internal.impl.XMLEntityScanner.checkLimit
+    10000000    0.14%        1  com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next
+    10000000    0.14%        1  cipherBlockChaining_decryptAESCrypt_stub (stub gen)
+    10000000    0.14%        1  __kernel_clock_gettime
+    10000000    0.14%        1  Universe::throw_illegal_access_error
+    10000000    0.14%        1  SymbolTable::new_symbol
+    10000000    0.14%        1  fwd_copy_again
+    10000000    0.14%        1  StringTable::intern
+    10000000    0.14%        1  StringTable::do_lookup
+    10000000    0.14%        1  PhaseIFG::remove_node
+    10000000    0.14%        1  PhaseChaitin::Split
+    10000000    0.14%        1  PhaseChaitin::Select
+    10000000    0.14%        1  PSCardTable::scavenge_contents_parallel
+    10000000    0.14%        1  Matcher::find_shared
+    10000000    0.14%        1  Java_java_lang_Class_forName0
+    10000000    0.14%        1  JVM_InternString
+    10000000    0.14%        1  JVM_IHashCode
+    10000000    0.14%        1  I2C/C2I adapters
+    10000000    0.14%        1  Compile::final_graph_reshaping_main_switch
+    10000000    0.14%        1  Arena::contains
+    10000000    0.14%        1  java.lang.Integer.hashCode
+    10000000    0.14%        1  java.util.HashMap.afterNodeAccess
+    10000000    0.14%        1  java.util.Formatter.ensureOpen
+    10000000    0.14%        1  java.util.ArrayList.contains
+    10000000    0.14%        1  java.util.AbstractQueue.addAll
+    10000000    0.14%        1  java.math.BigDecimal.valueOf
+    10000000    0.14%        1  java.math.BigDecimal.longDigitLength
+    10000000    0.14%        1  java.math.BigDecimal.divideAndRound
+    10000000    0.14%        1  java.lang.invoke.LambdaForm$MH.0x00003ff80121a400.invoke
+    10000000    0.14%        1  java.lang.invoke.LambdaForm$MH.0x00003ff80120c400.invokeExact_MT
+    10000000    0.14%        1  java.lang.ThreadLocal.get
+    10000000    0.14%        1  java.lang.ThreadLocal$ThreadLocalMap.cleanSomeSlots
+    10000000    0.14%        1  java.lang.System.identityHashCode
+    10000000    0.14%        1  java.lang.String.equals
+    10000000    0.14%        1  java.util.TimSort.gallopLeft
+    10000000    0.14%        1  java.lang.Class.getName
+    10000000    0.14%        1  java.lang.AbstractStringBuilder.ensureCapacitySameCoder
+    10000000    0.14%        1  java.io.ObjectStreamClass.getField
+    10000000    0.14%        1  java.io.ObjectStreamClass.getClassDataLayout0
+    10000000    0.14%        1  java.io.ObjectStreamClass.checkObjFieldValueTypes
+    10000000    0.14%        1  java.io.ObjectStreamClass$FieldReflector.getObjFieldValues
+    10000000    0.14%        1  java.io.ObjectInputStream$FieldValues.<init>
+    10000000    0.14%        1  java.io.ObjectInputStream$BlockDataInputStream.setBlockDataMode
+    10000000    0.14%        1  java.io.ObjectInputStream$BlockDataInputStream.readUTFSpan
+    10000000    0.14%        1  java.io.ObjectInputStream$BlockDataInputStream.readUTFBody
+    10000000    0.14%        1  java.io.ObjectInputStream$BlockDataInputStream.readFully
+    10000000    0.14%        1  int UNICODE::utf8_length_as_int<signed char>
+    10000000    0.14%        1  fwd_copy_aligned
